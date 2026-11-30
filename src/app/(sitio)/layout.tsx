@@ -29,6 +29,8 @@ const datosEstructurados = {
         postalCode: site.direccion.codigoPostal,
         addressCountry: site.direccion.codigoPais,
       },
+      // Mismo punto que la ficha de Google Maps (Alberti 1550).
+      geo: { "@type": "GeoCoordinates", latitude: -38.0120705, longitude: -57.5423583 },
       areaServed: [
         { "@type": "City", name: "Mar del Plata" },
         ...barrios.map((b) => ({ "@type": "Place", name: `${b}, Mar del Plata` })),

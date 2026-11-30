@@ -22,9 +22,11 @@ export const site = {
     instagram: "https://www.instagram.com/goicoecheapropiedades/",
     facebook: "https://www.facebook.com/people/Goicoechea-Propiedades/100010540184939/",
   },
-  // Link de la ficha de Google Business Profile (Google Maps). Cuando esté, se suma a los datos estructurados
+  // Link de la ficha de Google Business Profile (Google Maps). Se suma a los datos estructurados
   // y al mapa de la oficina, así Google une la web con la ficha del mapa.
-  googleBusiness: process.env.NEXT_PUBLIC_GOOGLE_BUSINESS ?? "",
+  googleBusiness:
+    process.env.NEXT_PUBLIC_GOOGLE_BUSINESS ||
+    "https://www.google.com/maps?cid=6712835203625150462",
   // Web actual en Tokko, hasta que el catálogo se lea desde la API.
   catalogoActual: "https://goicoecheapropiedades.com",
 };

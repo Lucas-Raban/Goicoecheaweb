@@ -22,19 +22,30 @@ export async function generateStaticParams() {
   return propiedades.length > 0 ? propiedades.map((p) => ({ slug: p.slug })) : [{ slug: SIN_DATOS }];
 }
 
+// Tipos donde "ambientes" no aplica (Tokko a veces manda 1 y saldría "Galpón ..., monoambiente").
+const sinAmbientes = /galp|local|terreno|lote|cochera|campo|oficina/i;
+
 function tituloSeo(p: Propiedad) {
   const op = p.operaciones[0] ? ` en ${nombresOperacion[p.operaciones[0].tipo].toLowerCase()}` : "";
-  const ambientes = p.ambientes === 1 ? ", monoambiente" : p.ambientes ? `, ${p.ambientes} ambientes` : "";
-  return `${p.tipo}${op} en ${p.barrio}${ambientes}`;
+  const conAmbientes = p.ambientes && !sinAmbientes.test(p.tipo);
+  const ambientes = !conAmbientes ? "" : p.ambientes === 1 ? ", monoambiente" : `, ${p.ambientes} ambientes`;
+  // Tokko escribe "Mar Del Plata" cuando no hay barrio cargado.
+  const barrio = /^mar del plata$/i.test(p.barrio.trim()) ? "Mar del Plata" : p.barrio;
+  return `${p.tipo}${op} en ${barrio}${ambientes}`;
 }
 
 export async function generateMetadata({ params }: PageProps<"/propiedades/[slug]">): Promise<Metadata> {
   const p = await getPropiedad((await params).slug);
   if (!p) return {};
-  const descripcion = p.descripcion.replace(/\s+/g, " ").slice(0, 155) || `${tituloSeo(p)}. ${p.direccion}, Mar del Plata.`;
+  // Arranca con tipo, barrio y dirección: así cada ficha tiene una descripción única aunque dos unidades
+  // del mismo edificio compartan el texto.
+  const texto = p.descripcion.replace(/\s+/g, " ").trim();
+  const descripcion = `${tituloSeo(p)}. ${p.direccion}.${texto ? ` ${texto}` : " Mar del Plata."}`;
   return {
-    title: `${tituloSeo(p)} | ${p.direccion}`,
-    description: descripcion,
+    // Sin el "| Goicoechea Propiedades" del final: el nombre ya sale arriba del resultado (WebSite en el
+    // JSON-LD) y así el título entra entero en Google.
+    title: { absolute: `${tituloSeo(p)} | ${p.direccion}` },
+    description: descripcion.length > 158 ? `${descripcion.slice(0, 155).trimEnd()}…` : descripcion,
     alternates: { canonical: `/propiedades/${p.slug}` },
     openGraph: { images: p.fotos.slice(0, 1).map((f) => ({ url: f.url })) },
   };

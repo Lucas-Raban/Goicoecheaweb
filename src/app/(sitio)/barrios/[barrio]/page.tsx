@@ -14,12 +14,19 @@ export function generateStaticParams() {
   return listaBarrios.map((b) => ({ barrio: b.slug }));
 }
 
+// Hasta ~155 caracteres para que Google no la corte: la frase fija y, si entra, la primera oración del barrio.
+function descripcionBarrio(nombre: string, texto: string) {
+  const base = `Propiedades en venta y alquiler en ${nombre}, Mar del Plata.`;
+  const primera = `${texto.split(". ")[0].replace(/\.$/, "")}.`;
+  return `${base} ${primera}`.length <= 155 ? `${base} ${primera}` : base;
+}
+
 export async function generateMetadata({ params }: PageProps<"/barrios/[barrio]">): Promise<Metadata> {
   const barrio = buscarBarrio((await params).barrio);
   if (!barrio) return {};
   return {
     title: `Propiedades en ${barrio.nombre}, Mar del Plata`,
-    description: `Departamentos, casas y locales en venta y alquiler en ${barrio.nombre}, Mar del Plata. ${barrio.descripcion.split(". ")[0]}.`,
+    description: descripcionBarrio(barrio.nombre, barrio.descripcion),
     alternates: { canonical: `/barrios/${barrio.slug}` },
   };
 }

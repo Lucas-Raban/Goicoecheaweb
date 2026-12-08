@@ -8,7 +8,7 @@ import { fotos } from "@/lib/fotos";
 import { getPropiedades } from "@/lib/propiedades";
 
 export const metadata: Metadata = {
-  title: "Emprendimientos en pozo y en construcción en Mar del Plata",
+  title: "Emprendimientos en pozo en Mar del Plata",
   description:
     "Departamentos en pozo y en construcción en Mar del Plata: estado de obra, fecha de entrega, unidades disponibles y formas de pago.",
   alternates: { canonical: "/emprendimientos" },

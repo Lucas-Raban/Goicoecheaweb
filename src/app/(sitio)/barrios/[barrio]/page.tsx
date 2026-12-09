@@ -9,6 +9,9 @@ import { buscarBarrio, listaBarrios } from "@/lib/barrios";
 import { fotos } from "@/lib/fotos";
 import { nombresOperacion, type Operacion } from "@/lib/propiedad";
 import { getPropiedades } from "@/lib/propiedades";
+import { combinacionesConPropiedades, rangoPrecios } from "@/lib/combinaciones";
+import { rutasOperacion } from "@/lib/propiedad";
+import { esDelTipo, listaTipos } from "@/lib/tipos";
 
 export function generateStaticParams() {
   return listaBarrios.map((b) => ({ barrio: b.slug }));
@@ -38,6 +41,18 @@ export default async function PaginaBarrio({ params }: PageProps<"/barrios/[barr
   if (!barrio) notFound();
 
   const propiedades = (await getPropiedades()).filter((p) => p.barrioSlug === barrio.slug);
+  // Resumen con datos reales de lo publicado: cantidad por operación y tipo, rango de precios y links a las
+  // páginas tipo + barrio que tienen suficientes propiedades.
+  const resumen = orden
+    .map((op) => {
+      const deOp = propiedades.filter((p) => p.operaciones.some((o) => o.tipo === op));
+      const tipos = listaTipos
+        .map((t) => ({ tipo: t, cantidad: deOp.filter((p) => esDelTipo(p.tipo, t.slug)).length }))
+        .filter((t) => t.cantidad > 0);
+      return { op, cantidad: deOp.length, tipos, rango: rangoPrecios(deOp, op) };
+    })
+    .filter((r) => r.cantidad > 0);
+  const combinaciones = combinacionesConPropiedades(propiedades);
 
   return (
     <>
@@ -72,6 +87,36 @@ export default async function PaginaBarrio({ params }: PageProps<"/barrios/[barr
           })}
         </div>
       </section>
+      {resumen.length > 0 && (
+        <section className="border-t border-borde">
+          <div className="mx-auto max-w-7xl px-4 py-16 md:px-8">
+            <h2 className="font-titulo text-3xl font-bold">Qué tenemos hoy en {barrio.nombre}</h2>
+            <ul className="mt-6 max-w-3xl space-y-3 text-gris">
+              {resumen.map((r) => (
+                <li key={r.op}>
+                  <strong className="text-azul">{nombresOperacion[r.op]}:</strong>{" "}
+                  {r.tipos.map((t) => `${t.cantidad} ${t.cantidad === 1 ? t.tipo.tipo.toLowerCase() : t.tipo.plural.toLowerCase()}`).join(", ")}
+                  {r.rango ? `, ${r.rango}` : ""}.{" "}
+                  <Link href={rutasOperacion[r.op]} className="underline underline-offset-4">
+                    Ver todo en {nombresOperacion[r.op].toLowerCase()}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            {combinaciones.length > 0 && (
+              <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
+                {combinaciones.map((c) => (
+                  <li key={c.ruta}>
+                    <Link href={c.ruta} className="underline-offset-4 hover:underline">
+                      {c.tipo.plural} {c.operacion === "venta" ? "en venta" : c.operacion === "alquiler" ? "en alquiler" : "en alquiler temporario"} en {barrio.nombre}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </section>
+      )}
       <section className="border-t border-borde bg-fondo">
         <div className="mx-auto max-w-7xl px-4 py-16 md:px-8">
           <h2 className="font-titulo text-2xl font-bold">Otros barrios</h2>

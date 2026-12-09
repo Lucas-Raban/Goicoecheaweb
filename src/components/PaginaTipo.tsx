@@ -4,7 +4,9 @@ import { fotos } from "@/lib/fotos";
 import { nombresOperacion, rutasOperacion, type Operacion } from "@/lib/propiedad";
 import { getPropiedades } from "@/lib/propiedades";
 import { buscarTipo, esDelTipo, listaTipos } from "@/lib/tipos";
+import { combinacionesConPropiedades } from "@/lib/combinaciones";
 import { guias } from "@/lib/guias";
+import Link from "next/link";
 import { Encabezado } from "./Encabezado";
 import { GuiaLocal } from "./GuiaLocal";
 import { Migas } from "./Migas";
@@ -41,6 +43,7 @@ export async function PaginaTipo({ operacion, slug }: { operacion: Operacion; sl
   const ruta = rutasOperacion[operacion];
   const titulo = `${t.plural} ${enOperacion[operacion]} en Mar del Plata`;
   const guia = propiedades.length > 0 ? guias[`${operacion}/${t.slug}`] : undefined;
+  const porBarrio = combinacionesConPropiedades(propiedades).filter((c) => c.operacion === operacion && c.tipo.slug === t.slug);
 
   return (
     <>
@@ -69,6 +72,24 @@ export async function PaginaTipo({ operacion, slug }: { operacion: Operacion; sl
           )}
         </div>
       </section>
+      {porBarrio.length > 0 && (
+        <section className="border-t border-borde bg-fondo">
+          <div className="mx-auto max-w-7xl px-4 py-16 md:px-8">
+            <h2 className="font-titulo text-2xl font-bold md:text-3xl">
+              {t.plural} {enOperacion[operacion]} por barrio
+            </h2>
+            <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
+              {porBarrio.map((c) => (
+                <li key={c.ruta}>
+                  <Link href={c.ruta} className="underline-offset-4 hover:underline">
+                    {t.plural} {enOperacion[operacion]} en {c.barrio.nombre} ({c.cantidad})
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
       {guia && <GuiaLocal guia={guia} />}
     </>
   );

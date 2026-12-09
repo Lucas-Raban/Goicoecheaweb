@@ -133,4 +133,89 @@ export const guias: Record<string, Guia> = {
       },
     ],
   },
+  "alquiler/casas": {
+    titulo: "Casas en alquiler en Mar del Plata",
+    parrafos: [
+      "Casas y chalets en alquiler anual en Mar del Plata, para familias o para quienes buscan patio y más espacio que en un departamento. Hay opciones en barrios residenciales como Los Troncos, Chauvin y Stella Maris, y en zonas más alejadas con terrenos grandes.",
+      "En cada ficha figuran los dormitorios, los baños, si tiene cochera, patio o parrilla, y el precio. Antes de la visita te contamos qué garantías acepta el dueño.",
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Quién se ocupa del jardín y del mantenimiento?",
+        respuesta: "Lo define el contrato. En general el inquilino cuida el jardín y el dueño se hace cargo de los arreglos estructurales; en cada caso te lo confirmamos.",
+      },
+      {
+        pregunta: "¿Aceptan mascotas en las casas?",
+        respuesta: "Depende de cada propietario. Contanos en la consulta y lo vemos antes de coordinar la visita.",
+      },
+    ],
+  },
+  "venta/ph": {
+    titulo: "PH en venta en Mar del Plata",
+    parrafos: [
+      "El PH es una opción intermedia entre el departamento y la casa: suele tener patio o terraza propia, pocas unidades por lote y expensas bajas o nulas. En Mar del Plata hay muchos en barrios como Chauvin, Güemes y La Perla.",
+      "En cada ficha está la superficie cubierta y descubierta, si está al frente o al fondo, y si tiene entrada independiente.",
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Un PH paga expensas?",
+        respuesta: "Algunos no tienen expensas y otros pagan un monto chico por los gastos comunes. Te lo confirmamos para cada propiedad.",
+      },
+      {
+        pregunta: "¿Se puede comprar un PH con crédito?",
+        respuesta: "Sí, si tiene la documentación en regla (subdivisión y reglamento de copropiedad). Lo revisamos antes de que hagas una oferta.",
+      },
+    ],
+  },
+  "venta/terrenos": {
+    titulo: "Terrenos en venta en Mar del Plata",
+    parrafos: [
+      "Lotes y terrenos en venta en Mar del Plata y alrededores, para construir tu casa, un edificio o para uso productivo. En la ciudad hay lotes en barrios residenciales; en Sierra de los Padres, Batán y sobre las rutas se consiguen superficies más grandes.",
+      "En cada ficha figuran las medidas y la superficie. Antes de comprar conviene revisar qué se puede construir según la zonificación y si el lote tiene los servicios.",
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Cómo sé qué puedo construir en un terreno?",
+        respuesta: "Depende de la zonificación del Código de Ordenamiento Territorial de General Pueyrredon. Te ayudamos a averiguarlo antes de ofertar.",
+      },
+      {
+        pregunta: "¿Los terrenos tienen servicios?",
+        respuesta: "Varía según la zona. En la ficha o en la consulta te decimos si tiene agua, cloacas, gas y luz.",
+      },
+    ],
+  },
+  "venta/locales": {
+    titulo: "Locales en venta en Mar del Plata",
+    parrafos: [
+      "Locales comerciales en venta en Mar del Plata, en el Centro, sobre Güemes y en avenidas con movimiento todo el año. Sirven para poner tu negocio o como inversión para alquilar.",
+      "En cada ficha figuran la superficie, el frente y si se vende con inquilino.",
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Conviene comprar un local para alquilar?",
+        respuesta: "Depende de la ubicación y del rubro que pueda funcionar ahí. Te pasamos cuánto se alquilan locales parecidos en la zona para que lo evalúes.",
+      },
+      {
+        pregunta: "¿Hay locales que se venden alquilados?",
+        respuesta: "Sí, a veces. Si buscás uno con renta, decínoslo y te mandamos las opciones.",
+      },
+    ],
+  },
+  "alquiler/locales": {
+    titulo: "Locales en alquiler en Mar del Plata",
+    parrafos: [
+      "Locales comerciales en alquiler en Mar del Plata, en zonas con movimiento todo el año como el Centro y Güemes, y en avenidas de los barrios.",
+      "Antes de la visita te contamos el precio, las expensas, el plazo que propone el dueño y si el local tiene habilitaciones anteriores.",
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Qué necesito para alquilar un local?",
+        respuesta: "En general, una garantía, documentación de la persona o empresa que alquila y el rubro que vas a poner, para chequear que se pueda habilitar.",
+      },
+      {
+        pregunta: "¿Quién tramita la habilitación?",
+        respuesta: "La habilitación municipal la tramita quien explota el local. Te orientamos para saber si el rubro se puede habilitar ahí.",
+      },
+    ],
+  },
 };

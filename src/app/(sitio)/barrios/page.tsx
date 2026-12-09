@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Encabezado } from "@/components/Encabezado";
 import { Migas } from "@/components/Migas";
+import { PreguntasFrecuentes } from "@/components/PreguntasFrecuentes";
 import { listaBarrios } from "@/lib/barrios";
 import { fotos } from "@/lib/fotos";
 
@@ -29,6 +30,30 @@ export default function Barrios() {
             </li>
           ))}
         </ul>
+      </section>
+      <section className="border-t border-borde bg-fondo">
+        <div className="mx-auto max-w-7xl px-4 py-16 md:px-8">
+          <PreguntasFrecuentes
+            preguntas={[
+              {
+                pregunta: "¿Cuál es el mejor barrio para vivir en Mar del Plata?",
+                respuesta: "Depende de lo que busques. Centro y Plaza Mitre tienen todos los servicios a mano; Playa Grande, La Perla y Stella Maris están cerca del mar; Los Troncos y Chauvin son más residenciales; Sierra de los Padres es para quien quiere verde y espacio.",
+              },
+              {
+                pregunta: "¿Qué barrio conviene para invertir y alquilar?",
+                respuesta: "Los departamentos chicos en zonas céntricas y cerca de la costa (Centro, Plaza Mitre, La Perla, Güemes) se alquilan todo el año y en temporada.",
+              },
+              {
+                pregunta: "¿Dónde hay casas con jardín?",
+                respuesta: "En Los Troncos, Chauvin y Stella Maris hay casas y chalets en barrio; en Sierra de los Padres y Batán se consiguen lotes más grandes.",
+              },
+              {
+                pregunta: "¿Trabajan en todos los barrios?",
+                respuesta: "Sí, vendemos, alquilamos y tasamos en toda Mar del Plata y alrededores. La oficina está en Alberti 1550, en Güemes.",
+              },
+            ]}
+          />
+        </div>
       </section>
     </>
   );

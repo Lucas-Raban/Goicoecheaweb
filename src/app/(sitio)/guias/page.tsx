@@ -29,6 +29,11 @@ export default function Guias() {
             </li>
           ))}
         </ul>
+        <p className="mt-10 text-gris">
+          También podés ver las{" "}
+          <Link href="/novedades" className="underline underline-offset-4">propiedades nuevas</Link> y los{" "}
+          <Link href="/precios" className="underline underline-offset-4">precios publicados del mes</Link>, que se actualizan solos.
+        </p>
       </section>
     </>
   );

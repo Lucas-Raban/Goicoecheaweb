@@ -5,6 +5,7 @@ import { rutasOperacion, type Operacion } from "@/lib/propiedad";
 import { getEmprendimientos } from "@/lib/emprendimientos";
 import { getPropiedades } from "@/lib/propiedades";
 import { esDelTipo, listaTipos } from "@/lib/tipos";
+import { combinacionesConPropiedades } from "@/lib/combinaciones";
 
 // Next no escapa las direcciones de las imágenes y las de Sanity traen "&" (?w=1800&auto=format), que rompe el XML.
 const escaparXml = (url: string) => url.replace(/&/g, "&amp;");
@@ -26,6 +27,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: ruta === "" ? 1 : 0.8,
     })),
     ...combinaciones.map((ruta) => ({ url: `${site.url}${ruta}`, changeFrequency: "daily" as const, priority: 0.8 })),
+    // Tipo + barrio con suficientes propiedades (ej. /venta/departamentos/plaza-mitre).
+    ...combinacionesConPropiedades(propiedades).map((c) => ({
+      url: `${site.url}${c.ruta}`,
+      changeFrequency: "daily" as const,
+      priority: 0.7,
+    })),
     ...listaBarrios.map((b) => ({
       url: `${site.url}/barrios/${b.slug}`,
       changeFrequency: "weekly" as const,

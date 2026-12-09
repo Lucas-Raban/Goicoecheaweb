@@ -4,7 +4,9 @@ import { fotos } from "@/lib/fotos";
 import { nombresOperacion, type Operacion } from "@/lib/propiedad";
 import { getPropiedades } from "@/lib/propiedades";
 import { esDelTipo, listaTipos } from "@/lib/tipos";
+import { guias } from "@/lib/guias";
 import { Encabezado } from "./Encabezado";
+import { GuiaLocal } from "./GuiaLocal";
 import { Migas } from "./Migas";
 import { SinPropiedades } from "./SinPropiedades";
 import { GrillaPropiedades } from "./TarjetaPropiedad";
@@ -79,6 +81,7 @@ export async function PaginaOperacion({ operacion, ruta }: { operacion: Operacio
           </ul>
         </div>
       </section>
+      <GuiaLocal guia={guias[operacion]} />
     </>
   );
 }

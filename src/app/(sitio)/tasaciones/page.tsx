@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Encabezado } from "@/components/Encabezado";
-import { JsonLd } from "@/components/JsonLd";
+import { PreguntasFrecuentes } from "@/components/PreguntasFrecuentes";
 import { fotos } from "@/lib/fotos";
 import { FormularioWhatsapp } from "@/components/FormularioWhatsapp";
 
@@ -75,27 +75,8 @@ export default function Tasaciones() {
 
       <section className="border-t border-borde bg-fondo">
         <div className="mx-auto max-w-7xl px-4 py-20 md:px-8">
-          <h2 className="font-titulo text-3xl font-bold md:text-4xl">Preguntas frecuentes</h2>
-          <div className="mt-10 grid gap-x-12 md:grid-cols-2">
-            {preguntas.map((p) => (
-              <div key={p.pregunta} className="border-t border-borde py-6">
-                <h3 className="font-bold">{p.pregunta}</h3>
-                <p className="mt-2 text-gris">{p.respuesta}</p>
-              </div>
-            ))}
-          </div>
+          <PreguntasFrecuentes preguntas={preguntas} />
         </div>
-        <JsonLd
-          datos={{
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: preguntas.map((p) => ({
-              "@type": "Question",
-              name: p.pregunta,
-              acceptedAnswer: { "@type": "Answer", text: p.respuesta },
-            })),
-          }}
-        />
       </section>
     </>
   );

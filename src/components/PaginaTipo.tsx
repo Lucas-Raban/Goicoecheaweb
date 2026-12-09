@@ -4,7 +4,9 @@ import { fotos } from "@/lib/fotos";
 import { nombresOperacion, rutasOperacion, type Operacion } from "@/lib/propiedad";
 import { getPropiedades } from "@/lib/propiedades";
 import { buscarTipo, esDelTipo, listaTipos } from "@/lib/tipos";
+import { guias } from "@/lib/guias";
 import { Encabezado } from "./Encabezado";
+import { GuiaLocal } from "./GuiaLocal";
 import { Migas } from "./Migas";
 import { SinPropiedades } from "./SinPropiedades";
 import { GrillaPropiedades } from "./TarjetaPropiedad";
@@ -38,6 +40,7 @@ export async function PaginaTipo({ operacion, slug }: { operacion: Operacion; sl
   const propiedades = await propiedadesDe(operacion, slug);
   const ruta = rutasOperacion[operacion];
   const titulo = `${t.plural} ${enOperacion[operacion]} en Mar del Plata`;
+  const guia = propiedades.length > 0 ? guias[`${operacion}/${t.slug}`] : undefined;
 
   return (
     <>
@@ -66,6 +69,7 @@ export async function PaginaTipo({ operacion, slug }: { operacion: Operacion; sl
           )}
         </div>
       </section>
+      {guia && <GuiaLocal guia={guia} />}
     </>
   );
 }

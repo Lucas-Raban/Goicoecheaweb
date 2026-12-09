@@ -82,6 +82,11 @@ export async function PaginaOperacion({ operacion, ruta }: { operacion: Operacio
         </div>
       </section>
       <GuiaLocal guia={guias[operacion]} />
+      <section className="mx-auto max-w-7xl px-4 pb-16 md:px-8">
+        <Link href="/guias" className="underline underline-offset-4">
+          {operacion === "venta" ? "Guía: boleto de compraventa y otros pasos para comprar" : "Guías: requisitos para alquilar y seguro de caución"}
+        </Link>
+      </section>
     </>
   );
 }

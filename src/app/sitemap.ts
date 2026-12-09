@@ -6,6 +6,7 @@ import { getEmprendimientos } from "@/lib/emprendimientos";
 import { getPropiedades } from "@/lib/propiedades";
 import { esDelTipo, listaTipos } from "@/lib/tipos";
 import { combinacionesConPropiedades } from "@/lib/combinaciones";
+import { articulos } from "@/lib/articulos";
 
 // Next no escapa las direcciones de las imágenes y las de Sanity traen "&" (?w=1800&auto=format), que rompe el XML.
 const escaparXml = (url: string) => url.replace(/&/g, "&amp;");
@@ -18,7 +19,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       .filter((t) => propiedades.some((p) => p.operaciones.some((o) => o.tipo === op) && esDelTipo(p.tipo, t.slug)))
       .map((t) => `${rutasOperacion[op]}/${t.slug}`),
   );
-  const fijas = ["", "/venta", "/alquiler", "/alquiler-temporario", "/emprendimientos", "/propiedades", "/barrios", "/tasaciones", "/nosotros", "/contacto"];
+  const fijas = ["", "/venta", "/alquiler", "/alquiler-temporario", "/emprendimientos", "/propiedades", "/barrios", "/tasaciones", "/nosotros", "/contacto", "/guias", ...articulos.map((a) => `/guias/${a.slug}`)];
 
   return [
     ...fijas.map((ruta) => ({

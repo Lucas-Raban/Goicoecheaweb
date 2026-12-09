@@ -1,0 +1,179 @@
+import type { Pregunta } from "@/components/PreguntasFrecuentes";
+
+// Guías para búsquedas informativas con volumen ("boleto de compraventa", "seguro de caución alquiler",
+// "requisitos para alquilar"). Atraen visitas y links, y llevan a las páginas de propiedades.
+// Información general, sin cifras que cambian: lo específico se remite a la consulta o al escribano.
+export type Articulo = {
+  slug: string;
+  titulo: string;
+  descripcion: string;
+  publicado: string;
+  secciones: { titulo: string; parrafos: string[] }[];
+  preguntas: Pregunta[];
+  relacionados: { href: string; texto: string }[];
+};
+
+export const articulos: Articulo[] = [
+  {
+    slug: "boleto-de-compraventa",
+    titulo: "Boleto de compraventa: qué es y cómo funciona",
+    descripcion:
+      "Qué es el boleto de compraventa, qué incluye, en qué se diferencia de la escritura y qué revisar antes de firmarlo al comprar una propiedad.",
+    publicado: "2026-12-09",
+    secciones: [
+      {
+        titulo: "Qué es el boleto de compraventa",
+        parrafos: [
+          "El boleto de compraventa es el contrato en el que comprador y vendedor se comprometen a hacer la escritura de una propiedad en una fecha y por un precio acordados. Se firma después de la reserva o la seña, y antes de la escritura.",
+          "Con el boleto el comprador suele pagar una parte del precio y, a veces, recibe la posesión. Pero la propiedad pasa a su nombre recién con la escritura ante escribano y su inscripción en el Registro de la Propiedad.",
+        ],
+      },
+      {
+        titulo: "Qué tiene que decir el boleto",
+        parrafos: [
+          "Los datos de las partes y de la propiedad (dirección, nomenclatura catastral, superficie), el precio y la moneda, cuánto se paga al firmar y cómo se paga el saldo, la fecha y el escribano de la escritura, quién se queda con la posesión y desde cuándo, y qué pasa si alguna de las partes no cumple.",
+          "También conviene que diga que la propiedad se entrega libre de deudas (impuestos, expensas, servicios) y de ocupantes, salvo que se acuerde otra cosa.",
+        ],
+      },
+      {
+        titulo: "Boleto o escritura directa",
+        parrafos: [
+          "Cuando la documentación está lista y el comprador tiene el dinero, muchas operaciones van directo de la reserva a la escritura, sin boleto. El boleto sirve cuando hace falta tiempo: para reunir el dinero, tramitar un crédito o completar papeles de la propiedad.",
+          "En propiedades en pozo es habitual firmar boleto durante la obra y escriturar cuando el edificio está terminado y subdividido.",
+        ],
+      },
+      {
+        titulo: "Qué revisar antes de firmar",
+        parrafos: [
+          "Que quien vende sea el titular o tenga un poder vigente, que no haya embargos ni inhibiciones, y que el precio y los plazos sean los que acordaron. Es recomendable que el escribano lo revise y que las firmas estén certificadas.",
+          "En Goicoechea Propiedades preparamos el boleto con el escribano y lo repasamos con las dos partes antes de la firma.",
+        ],
+      },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿El boleto de compraventa me hace dueño?",
+        respuesta: "No. Te da derecho a exigir la escritura, pero la propiedad pasa a tu nombre con la escritura y su inscripción en el Registro de la Propiedad.",
+      },
+      {
+        pregunta: "¿Qué pasa si el vendedor no quiere escriturar?",
+        respuesta: "El boleto te permite reclamar la escritura o la devolución de lo pagado con las penalidades que fije el contrato. Por eso conviene que esas cláusulas estén claras.",
+      },
+      {
+        pregunta: "¿Es obligatorio firmar boleto antes de la escritura?",
+        respuesta: "No. Si está todo listo, se puede pasar de la reserva directamente a la escritura.",
+      },
+    ],
+    relacionados: [
+      { href: "/venta", texto: "Propiedades en venta en Mar del Plata" },
+      { href: "/emprendimientos", texto: "Emprendimientos en pozo" },
+      { href: "/tasaciones", texto: "Tasá tu propiedad sin costo" },
+    ],
+  },
+  {
+    slug: "seguro-de-caucion-alquiler",
+    titulo: "Seguro de caución para alquilar: cómo funciona",
+    descripcion:
+      "Qué es el seguro de caución para alquileres, qué cubre, qué requisitos pide y en qué se diferencia de la garantía propietaria.",
+    publicado: "2026-12-09",
+    secciones: [
+      {
+        titulo: "Qué es el seguro de caución",
+        parrafos: [
+          "Es una póliza que contrata el inquilino con una aseguradora y que reemplaza a la garantía propietaria. Si el inquilino deja de pagar el alquiler o las expensas, la aseguradora le paga al dueño y después le reclama la deuda al inquilino.",
+          "Lo usan sobre todo quienes no tienen un familiar o conocido con una propiedad para poner de garantía.",
+        ],
+      },
+      {
+        titulo: "Qué cubre",
+        parrafos: [
+          "En general cubre el alquiler y las expensas impagas, y en muchas pólizas también los gastos de un eventual desalojo y daños a la propiedad. Lo que cubre exactamente depende de cada aseguradora y de la póliza, por eso hay que leerla antes de firmar.",
+        ],
+      },
+      {
+        titulo: "Qué piden y cuánto cuesta",
+        parrafos: [
+          "Las aseguradoras piden documento y demostrar ingresos (recibos de sueldo, monotributo o constancia de autónomos). Algunas aceptan sumar ingresos de dos personas.",
+          "El costo se calcula sobre el total del contrato y se puede pagar en cuotas. Varía entre aseguradoras, así que conviene pedir más de una cotización.",
+        ],
+      },
+      {
+        titulo: "¿El dueño lo tiene que aceptar?",
+        parrafos: [
+          "Cada propietario decide qué garantías acepta. Muchos aceptan caución de aseguradoras conocidas. En cada propiedad que publicamos te decimos qué garantías acepta el dueño antes de la visita.",
+        ],
+      },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Puedo alquilar sin garantía propietaria?",
+        respuesta: "Sí, si el dueño acepta seguro de caución u otra garantía. Te lo confirmamos para cada propiedad.",
+      },
+      {
+        pregunta: "¿Quién paga el seguro de caución?",
+        respuesta: "Lo paga el inquilino, normalmente al firmar el contrato o en cuotas.",
+      },
+      {
+        pregunta: "¿Qué pasa si dejo de pagar con seguro de caución?",
+        respuesta: "La aseguradora le paga al dueño y después te reclama a vos lo que pagó, con los gastos.",
+      },
+    ],
+    relacionados: [
+      { href: "/alquiler", texto: "Alquileres en Mar del Plata" },
+      { href: "/guias/requisitos-para-alquilar-en-mar-del-plata", texto: "Requisitos para alquilar en Mar del Plata" },
+    ],
+  },
+  {
+    slug: "requisitos-para-alquilar-en-mar-del-plata",
+    titulo: "Requisitos para alquilar en Mar del Plata",
+    descripcion:
+      "Qué papeles y garantías piden para alquilar un departamento o una casa en Mar del Plata, y cuánto hay que tener para entrar.",
+    publicado: "2026-12-09",
+    secciones: [
+      {
+        titulo: "Documentación",
+        parrafos: [
+          "DNI y comprobante de ingresos: recibos de sueldo si sos empleado, o constancia de monotributo o de autónomos con las últimas declaraciones si trabajás por tu cuenta. Algunos dueños piden también referencias de un alquiler anterior.",
+        ],
+      },
+      {
+        titulo: "Garantía",
+        parrafos: [
+          "La más común es la garantía propietaria: una persona con una propiedad a su nombre (en general en la provincia de Buenos Aires) que firma como garante. Otras opciones son el seguro de caución o, según el dueño, recibos de sueldo de un garante.",
+          "Cada propietario define qué garantías acepta. Te lo decimos antes de que vayas a ver la propiedad.",
+        ],
+      },
+      {
+        titulo: "Cuánto hay que tener para entrar",
+        parrafos: [
+          "Normalmente el primer mes de alquiler, un depósito en garantía y los honorarios de la inmobiliaria, más el costo de la garantía si es un seguro de caución. Para cada propiedad te pasamos el monto exacto.",
+        ],
+      },
+      {
+        titulo: "Plazo y actualización",
+        parrafos: [
+          "Hoy el plazo del contrato, la moneda y la forma de actualizar el precio se acuerdan entre las partes. Revisá esos puntos antes de firmar: cada cuánto se actualiza, con qué índice y qué pasa si querés irte antes.",
+        ],
+      },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Puedo alquilar siendo monotributista?",
+        respuesta: "Sí. Se presentan la constancia de monotributo y los últimos pagos o facturas para demostrar ingresos.",
+      },
+      {
+        pregunta: "¿Sirve una garantía de otra provincia?",
+        respuesta: "Depende del dueño. Muchos piden que la propiedad esté en la provincia de Buenos Aires; consultanos para cada caso.",
+      },
+    ],
+    relacionados: [
+      { href: "/alquiler", texto: "Alquileres en Mar del Plata" },
+      { href: "/guias/seguro-de-caucion-alquiler", texto: "Seguro de caución para alquilar" },
+      { href: "/alquiler-temporario", texto: "Alquiler temporario" },
+    ],
+  },
+];
+
+export function buscarArticulo(slug: string) {
+  return articulos.find((a) => a.slug === slug);
+}

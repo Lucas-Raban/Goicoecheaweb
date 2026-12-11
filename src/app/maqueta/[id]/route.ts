@@ -12,6 +12,9 @@ export async function GET(_request: Request, { params }: RouteContext<"/maqueta/
       "content-type": "text/html; charset=utf-8",
       "content-security-policy": "sandbox allow-scripts allow-popups allow-popups-to-escape-sandbox",
       "cache-control": "public, max-age=300",
+      // Es una pieza que se ve dentro de la ficha. Las unidades iguales comparten el mismo archivo y Google las
+      // marcaba como duplicadas: así no las guarda como páginas sueltas.
+      "x-robots-tag": "noindex",
     },
   });
 }

@@ -1,4 +1,5 @@
 import "server-only";
+import { cacheLife, cacheTag } from "next/cache";
 import { getMultimediaTokko, getPropiedadesPanel, type MultimediaTokko } from "./sanity";
 import { getPropiedadesTokko } from "./tokko";
 import type { Propiedad } from "./propiedad";
@@ -38,6 +39,11 @@ export async function getPropiedades() {
   );
 }
 
+// Caché propio por dirección: una ficha que no estaba cuando se publicó la web (propiedad cargada después en
+// Tokko o en el panel) se arma con la lista al día y no con la que quedó guardada al publicar.
 export async function getPropiedad(slug: string) {
+  "use cache";
+  cacheLife("minutes");
+  cacheTag("propiedades");
   return (await getPropiedades()).find((p) => p.slug === slug);
 }

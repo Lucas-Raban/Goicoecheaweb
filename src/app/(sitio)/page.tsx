@@ -50,8 +50,8 @@ export const metadata: Metadata = {
 
 export default async function Inicio() {
   const propiedades = await getPropiedades();
-  // Las marcadas como destacadas (de la más nueva a la más vieja); si son menos de 6, se completa con las más nuevas.
-  const destacadas = [...propiedades.filter((p) => p.destacada), ...propiedades.filter((p) => !p.destacada)].slice(0, 6);
+  // Solo las marcadas como destacadas (estrella de Tokko o tilde del panel), de la más nueva a la más vieja.
+  const destacadas = propiedades.filter((p) => p.destacada).slice(0, 6);
 
   return (
     <>

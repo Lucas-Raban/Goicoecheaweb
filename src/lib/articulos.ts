@@ -172,6 +172,69 @@ export const articulos: Articulo[] = [
       { href: "/alquiler-temporario", texto: "Alquiler temporario" },
     ],
   },
+  {
+    slug: "que-son-las-expensas",
+    titulo: "Qué son las expensas y cómo se calculan",
+    descripcion:
+      "Qué son las expensas, qué diferencia hay entre ordinarias y extraordinarias, quién las paga en un alquiler y qué mirar antes de comprar un departamento.",
+    publicado: "2026-12-15",
+    secciones: [
+      {
+        titulo: "Qué son las expensas",
+        parrafos: [
+          "Las expensas son lo que paga cada unidad de un edificio o de un PH para cubrir los gastos comunes: la limpieza y la luz de los pasillos, el ascensor, el encargado, el seguro del edificio, la administración y los arreglos de las partes que son de todos.",
+          "Las cobra el consorcio, que es el conjunto de propietarios, a través de un administrador. Cada mes llega una liquidación con el detalle de lo que se gastó y lo que le toca pagar a cada unidad.",
+        ],
+      },
+      {
+        titulo: "Ordinarias y extraordinarias",
+        parrafos: [
+          "Las ordinarias son los gastos de todos los meses para que el edificio funcione: sueldos, servicios comunes, mantenimiento, abono del ascensor. Las extraordinarias son gastos puntuales que decide el consorcio, como pintar la fachada, cambiar el ascensor, impermeabilizar la terraza o armar un fondo de reserva.",
+          "En la liquidación aparecen separadas. Si vas a alquilar o a comprar, pedí ver las últimas liquidaciones: te dicen cuánto se paga de verdad y si hay obras aprobadas que todavía no se cobraron.",
+        ],
+      },
+      {
+        titulo: "Cómo se calcula lo que paga cada unidad",
+        parrafos: [
+          "No pagan todos lo mismo. El reglamento de copropiedad le asigna a cada unidad un porcentaje, que suele depender de su superficie y su ubicación, y ese porcentaje se aplica sobre el total de gastos del mes. Un departamento grande paga más que un monoambiente del mismo edificio.",
+          "Lo que más mueve el monto son los servicios del edificio. Un edificio con encargado que vive ahí, pileta, cocheras con portón automático o varios ascensores tiene expensas más altas que uno chico sin amenities. En Mar del Plata pasa mucho con los edificios frente al mar: el salitre obliga a mantener fachadas y carpinterías más seguido.",
+        ],
+      },
+      {
+        titulo: "Quién las paga en un alquiler",
+        parrafos: [
+          "Lo habitual es que el inquilino pague las ordinarias y el propietario las extraordinarias, porque estas últimas mejoran o conservan algo que es del dueño. De todas formas, lo que vale es lo que diga el contrato, así que leé bien esa cláusula antes de firmar.",
+          "Cuando compares alquileres, sumá el alquiler y las expensas. Dos departamentos con el mismo precio pueden tener una diferencia grande en el total que pagás cada mes.",
+        ],
+      },
+      {
+        titulo: "Qué mirar si vas a comprar",
+        parrafos: [
+          "Las deudas de expensas quedan atadas a la unidad, no a la persona. Por eso, antes de escriturar, el escribano pide al administrador un certificado de deuda para asegurarse de que el departamento se entrega al día. También conviene preguntar si hay juicios contra el consorcio o obras grandes en carpeta.",
+          "En Goicoechea Propiedades cargamos el valor de las expensas en cada ficha, y en el buscador podés filtrar por expensas máximas para ver solo lo que entra en tu presupuesto.",
+        ],
+      },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Una casa paga expensas?",
+        respuesta: "Una casa sola, no. Sí pagan los PH con partes comunes, los barrios cerrados y los complejos de dúplex, aunque en general con montos más bajos que un edificio con servicios.",
+      },
+      {
+        pregunta: "¿Qué pasa si compro un departamento con expensas atrasadas?",
+        respuesta: "La deuda sigue con la unidad, así que el consorcio se la puede reclamar al nuevo dueño. Por eso se pide el certificado de deuda antes de escriturar y, si hay saldo, se cancela en la operación. Si tenés dudas sobre tu caso, consultalo con el escribano.",
+      },
+      {
+        pregunta: "¿Las expensas se pueden bajar?",
+        respuesta: "Las decide la asamblea de propietarios, así que solo se bajan si el consorcio aprueba recortar gastos o cambiar servicios. Un inquilino no las puede modificar, pero sí pedir ver las liquidaciones.",
+      },
+    ],
+    relacionados: [
+      { href: "/venta/departamentos", texto: "Departamentos en venta en Mar del Plata" },
+      { href: "/alquiler", texto: "Alquileres en Mar del Plata" },
+      { href: "/guias/requisitos-para-alquilar-en-mar-del-plata", texto: "Requisitos para alquilar en Mar del Plata" },
+    ],
+  },
 ];
 
 export function buscarArticulo(slug: string) {

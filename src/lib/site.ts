@@ -66,6 +66,7 @@ export const navegacion = [
   { href: "/alquiler-temporario", label: "Temporario" },
   { href: "/emprendimientos", label: "Emprendimientos" },
   { href: "/tasaciones", label: "Tasaciones" },
+  { href: "/guias", label: "Guías" },
   { href: "/nosotros", label: "Nosotros" },
   { href: "/contacto", label: "Contacto" },
 ];

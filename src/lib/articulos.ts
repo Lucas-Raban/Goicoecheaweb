@@ -237,6 +237,11 @@ export const articulos: Articulo[] = [
   },
 ];
 
+// De la más nueva a la más vieja (las notas nuevas se agregan al final de la lista).
+export function articulosRecientes() {
+  return [...articulos].sort((a, b) => b.publicado.localeCompare(a.publicado));
+}
+
 export function buscarArticulo(slug: string) {
   return articulos.find((a) => a.slug === slug);
 }

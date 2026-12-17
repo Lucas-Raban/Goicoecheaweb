@@ -1,7 +1,9 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { rutasOperacion, type Operacion } from "@/lib/propiedad";
 import { destinoEmprendimientoPerdido, destinoFichaPerdida, type Direcciones } from "@/lib/redirecciones";
-import { buscarTipo } from "@/lib/tipos";
+import { buscarBarrio } from "@/lib/barrios";
+import { slugify } from "@/lib/texto";
+import { buscarTipo, listaTipos } from "@/lib/tipos";
 
 // Direcciones de la web anterior (Tokko) que Google ya tiene indexadas. Redirigen con 301 para no perder posicionamiento.
 // La comparación distingue mayúsculas, así /Venta redirige pero /venta sigue de largo.
@@ -20,6 +22,19 @@ const anteriores: Record<string, string> = {
   "/Tasaciones": "/tasaciones",
   "/Propiedades": "/propiedades",
 };
+
+// Listados de la web anterior armados como /Casas-en-Venta, /Departamentos-en-Alquiler o
+// /Departamentos-en-Venta-en-Centro: van al listado equivalente (/venta/casas, /venta/departamentos/centro).
+function listadoAnterior(ruta: string) {
+  const m = slugify(ruta).match(/^([a-z]+)-en-(venta|alquiler-temporario|alquiler)(?:-en-(.+))?$/);
+  if (!m) return null;
+  const [, tipoViejo, operacion, barrioViejo] = m;
+  const base = operacion === "venta" ? "/venta" : operacion === "alquiler" ? "/alquiler" : "/alquiler-temporario";
+  const tipo = listaTipos.find((t) => [t.slug, slugify(t.plural), slugify(t.tipo)].includes(tipoViejo));
+  if (!tipo) return base;
+  const barrio = barrioViejo ? buscarBarrio(barrioViejo) : undefined;
+  return barrio ? `${base}/${tipo.slug}/${barrio.slug}` : `${base}/${tipo.slug}`;
+}
 
 const operacionDeRuta = Object.fromEntries(Object.entries(rutasOperacion).map(([op, ruta]) => [ruta.slice(1), op])) as Record<
   string,
@@ -51,6 +66,8 @@ export async function proxy(request: NextRequest) {
   const ruta = request.nextUrl.pathname.replace(/(.)\/$/, "$1");
   const anterior = anteriores[ruta];
   if (anterior) return mover(request, anterior);
+  const listado = listadoAnterior(ruta);
+  if (listado) return mover(request, listado);
 
   const [, seccion, a, b] = ruta.split("/");
 
@@ -101,6 +118,8 @@ export const config = {
     "/Alquileres",
     "/Tasaciones",
     "/Propiedades",
+    // Listados viejos de Tokko: /Casas-en-Venta, /Departamentos-en-Alquiler, etc.
+    "/:listado([A-Za-z]+-en-[^/]+)",
     "/propiedades/:slug",
     "/emprendimientos/:slug",
     "/venta/:tipo/:barrio?",

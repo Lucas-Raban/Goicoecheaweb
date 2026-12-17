@@ -43,7 +43,7 @@ export function Header() {
             width={260}
             height={56}
             priority
-            className="w-[230px] xl:w-[260px]"
+            className="w-[230px] 2xl:w-[260px]"
           />
         </Link>
 
@@ -55,7 +55,7 @@ export function Header() {
                 key={item.href}
                 href={item.href}
                 aria-current={actual ? "page" : undefined}
-                className={`-mb-px rounded-t-md border border-b-0 px-3 py-2.5 text-[13px] font-bold transition-colors xl:text-sm ${
+                className={`-mb-px rounded-t-md border border-b-0 px-3 py-2.5 xl:px-2.5 2xl:px-3 text-[13px] font-bold transition-colors xl:text-sm ${
                   claro
                     ? actual
                       ? "border-borde bg-white text-azul shadow-[inset_0_2px_0_var(--color-azul)]"

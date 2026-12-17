@@ -5,6 +5,7 @@ import { Buscador } from "@/components/Buscador";
 import { Equipo } from "@/components/Equipo";
 import { GrillaPropiedades } from "@/components/TarjetaPropiedad";
 import { VideoFondo } from "@/components/VideoFondo";
+import { articulosRecientes } from "@/lib/articulos";
 import { listaBarrios } from "@/lib/barrios";
 import { linkWhatsapp, site } from "@/lib/site";
 import { getPropiedades } from "@/lib/propiedades";
@@ -189,6 +190,32 @@ export default async function Inicio() {
             })}
           </ul>
         </div>
+      </section>
+
+      {/* Guías: las últimas notas, para que se vean desde el inicio */}
+      <section className="mx-auto max-w-7xl px-4 pt-24 md:px-8 md:pt-32">
+        <div className="grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
+          <div>
+            <h2 className="font-titulo text-4xl leading-[1.05] font-bold tracking-[-0.01em] md:text-5xl">Guías para comprar y alquilar</h2>
+            <p className="mt-4 max-w-lg text-gris">Lo que conviene saber antes de firmar, explicado en simple.</p>
+          </div>
+          <Link href="/guias" className="group inline-flex items-center gap-3 font-bold text-azul">
+            <span className="border-b border-azul pb-1">Todas las guías</span>
+            <Flecha className="transition group-hover:translate-x-1" />
+          </Link>
+        </div>
+        <ul className="mt-10 grid border-t border-borde md:grid-cols-3">
+          {articulosRecientes()
+            .slice(0, 3)
+            .map((a, i) => (
+              <li key={a.slug} className={`border-b border-borde md:border-b-0 ${i > 0 ? "md:border-l md:pl-8" : ""} md:pr-8`}>
+                <Link href={`/guias/${a.slug}`} className="group block py-8">
+                  <h3 className="font-titulo text-2xl font-bold group-hover:underline">{a.titulo}</h3>
+                  <p className="mt-3 text-gris">{a.descripcion}</p>
+                </Link>
+              </li>
+            ))}
+        </ul>
       </section>
 
       {/* Equipo */}

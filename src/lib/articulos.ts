@@ -235,6 +235,69 @@ export const articulos: Articulo[] = [
       { href: "/guias/requisitos-para-alquilar-en-mar-del-plata", texto: "Requisitos para alquilar en Mar del Plata" },
     ],
   },
+  {
+    slug: "como-funciona-un-credito-hipotecario",
+    titulo: "Cómo funciona un crédito hipotecario",
+    descripcion:
+      "Qué es un crédito hipotecario, qué parte de la compra financia el banco, qué te piden para aprobarlo y cómo se firma la escritura con hipoteca.",
+    publicado: "2026-12-17",
+    secciones: [
+      {
+        titulo: "Qué es un crédito hipotecario",
+        parrafos: [
+          "Es un préstamo que te da un banco para comprar, construir o ampliar una vivienda, y que se devuelve en cuotas durante muchos años. La diferencia con otros préstamos es la garantía: la propiedad que comprás queda hipotecada a favor del banco hasta que terminás de pagar.",
+          "Mientras tanto, la casa o el departamento es tuyo. Vivís ahí, lo podés alquilar según lo que permita el contrato del crédito y figura a tu nombre en la escritura. La hipoteca es una anotación en el registro que se levanta cuando cancelás la deuda.",
+        ],
+      },
+      {
+        titulo: "Qué parte de la compra financia el banco",
+        parrafos: [
+          "El banco no presta el total. Tasa la propiedad por su cuenta y financia una parte de ese valor o del precio de compra, el que sea menor. El resto lo tenés que poner vos, junto con los gastos de escritura, la comisión inmobiliaria y lo que cobre el propio banco por tasar y otorgar el crédito.",
+          "Cada banco tiene su línea y sus condiciones, y cambian seguido: el porcentaje que financia, el plazo, si la cuota es fija o se ajusta, si es solo para vivienda única. Antes de salir a buscar, conviene hacer la simulación en dos o tres bancos para saber con cuánto ahorro propio necesitás contar.",
+        ],
+      },
+      {
+        titulo: "Qué te piden para aprobarlo",
+        parrafos: [
+          "Lo primero que mira el banco es cuánto ganás y de qué forma. La cuota no puede pasar de una parte de tus ingresos, así que eso define el monto máximo. Te van a pedir recibos de sueldo o, si sos independiente, constancias de inscripción y declaraciones juradas, además de revisar tu historial en el sistema financiero.",
+          "Si los ingresos no alcanzan, muchos bancos aceptan sumar los de tu pareja o de un familiar como codeudor. Tener la cuenta sueldo en el mismo banco suele ayudar. La preaprobación te da una idea del monto, pero el crédito queda firme recién cuando el banco aprueba también la propiedad.",
+        ],
+      },
+      {
+        titulo: "La propiedad también tiene que pasar el filtro",
+        parrafos: [
+          "No cualquier inmueble es apto para crédito. El banco manda su tasador y su escribano revisa los títulos: la propiedad tiene que tener los planos aprobados, estar en condiciones de habitarse y no tener problemas de dominio. Una construcción sin declarar o un departamento sin subdivisión en propiedad horizontal pueden trabar la operación.",
+          "Por eso, si vas a comprar con crédito, decilo desde el principio. Le sirve al vendedor para saber que los plazos son más largos que en una compra al contado, y te sirve a vos para no reservar algo que después el banco no acepta.",
+        ],
+      },
+      {
+        titulo: "Cómo se firma la compra",
+        parrafos: [
+          "La escritura con crédito se hace en un solo acto: el vendedor te transfiere la propiedad, el banco desembolsa el préstamo y, en el mismo momento, se constituye la hipoteca. En general el escribano lo designa el banco. Entre la reserva y la escritura pasan más semanas que en una compra sin financiación, porque hay que esperar la tasación y la aprobación final.",
+          "Las condiciones de cada crédito, las tasas y los costos cambian, así que pedí siempre la información actualizada en el banco y consultá con el escribano lo que tenga que ver con tu caso. En Goicoechea Propiedades te podemos indicar qué propiedades de nuestra cartera están en condiciones de venderse con crédito.",
+        ],
+      },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Puedo usar un crédito hipotecario para comprar en pozo?",
+        respuesta: "En general no, porque el banco necesita una propiedad terminada y escriturable como garantía. Algunas líneas financian la construcción o la compra de unidades a estrenar, pero cada banco define sus condiciones.",
+      },
+      {
+        pregunta: "¿Puedo vender una propiedad que tiene hipoteca?",
+        respuesta: "Sí. Lo habitual es cancelar el saldo del crédito con el dinero de la venta en el momento de escriturar, y el escribano se ocupa de levantar la hipoteca. Conviene pedir antes al banco el monto exacto que falta pagar.",
+      },
+      {
+        pregunta: "¿Qué pasa si dejo de pagar las cuotas?",
+        respuesta: "El banco puede reclamar la deuda y, como último recurso, ejecutar la hipoteca. Si ves que vas a tener problemas para pagar, hablá con el banco antes de atrasarte y consultá con un abogado si hace falta.",
+      },
+    ],
+    relacionados: [
+      { href: "/venta", texto: "Propiedades en venta en Mar del Plata" },
+      { href: "/guias/boleto-de-compraventa", texto: "Boleto de compraventa: qué es y cómo funciona" },
+      { href: "/tasaciones", texto: "Tasaciones" },
+    ],
+  },
 ];
 
 // De la más nueva a la más vieja (las notas nuevas se agregan al final de la lista).

@@ -298,6 +298,69 @@ export const articulos: Articulo[] = [
       { href: "/tasaciones", texto: "Tasaciones" },
     ],
   },
+  {
+    slug: "alquiler-temporario-en-mar-del-plata",
+    titulo: "Alquiler temporario en Mar del Plata: qué tener en cuenta",
+    descripcion:
+      "Consejos para alquilar temporario en Mar del Plata: cuándo reservar, qué preguntar, cómo pagar la seña sin riesgos y qué conviene si sos propietario.",
+    publicado: "2026-12-21",
+    secciones: [
+      {
+        titulo: "Cuándo conviene reservar",
+        parrafos: [
+          "En Mar del Plata la demanda se concentra en enero, febrero y los fines de semana largos. Para esas fechas, lo que está cerca de la playa o tiene cochera se reserva con semanas o meses de anticipación, y lo que queda libre a último momento suele ser lo que menos se ajusta a lo que buscabas.",
+          "Fuera de temporada pasa lo contrario: hay más oferta, se puede elegir con más calma y muchos propietarios aceptan estadías más cortas o más largas que en verano. Si tus fechas son flexibles, marzo y diciembre son buenos meses para conocer la ciudad con menos gente.",
+        ],
+      },
+      {
+        titulo: "Qué preguntar antes de reservar",
+        parrafos: [
+          "Pedí la dirección exacta o, al menos, la cuadra, para saber a cuánto queda la playa y qué tenés cerca. Preguntá cuántas personas entran de verdad (no es lo mismo una cama que un sillón cama), si hay ropa de cama y toallas, si hay cochera o dónde se estaciona, si el edificio tiene ascensor y si se aceptan mascotas.",
+          "También conviene saber el horario de entrada y salida, si hay wifi y calefacción o aire acondicionado, y qué está incluido en el precio: limpieza final, servicios, cochera. Que te manden fotos actuales de todos los ambientes, no solo del living.",
+        ],
+      },
+      {
+        titulo: "Seña, depósito y contrato",
+        parrafos: [
+          "Lo habitual es pagar una seña para reservar y el resto al llegar, más un depósito en garantía que se devuelve al irte si la unidad queda como la recibiste. Antes de transferir, confirmá que quien publica es el dueño o una inmobiliaria matriculada: pedí el nombre completo, buscá el aviso en más de un lugar y desconfiá de precios muy por debajo del resto o de apuros para que pagues ya.",
+          "Aunque sea por pocos días, pedí algo por escrito con las fechas, la cantidad de personas, el precio total, lo que pagaste de seña, el monto del depósito y qué pasa si alguno cancela. Guardá los comprobantes de cada pago.",
+        ],
+      },
+      {
+        titulo: "Al llegar y al irte",
+        parrafos: [
+          "Cuando entres, recorré la unidad con quien te entrega las llaves y avisá en el momento si algo no funciona o está roto. Unas fotos con fecha te ahorran discusiones al momento de recuperar el depósito.",
+          "Al irte, dejá todo como lo encontraste y acordá cómo y cuándo te devuelven el depósito. Si hubo algún daño, es mejor hablarlo ahí que por mensaje días después.",
+        ],
+      },
+      {
+        titulo: "Si sos propietario",
+        parrafos: [
+          "Antes de publicar, revisá que el reglamento del edificio permita el alquiler temporario y que la unidad esté en condiciones: lo que se rompe en plena temporada es difícil de arreglar a tiempo. Fotos reales y una descripción honesta evitan reclamos y malas reseñas.",
+          "Hacé un inventario de lo que hay en la unidad, pedí los datos de quienes se alojan y dejá por escrito las condiciones de la estadía y del depósito. Lo que tenga que ver con impuestos, habilitaciones o un contrato puntual consultalo con un contador o un abogado, porque depende de cada caso. En Goicoechea Propiedades nos podemos ocupar de publicar tu propiedad, atender las consultas y las reservas y entregar las llaves.",
+        ],
+      },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Cuánta anticipación hace falta para alquilar en enero?",
+        respuesta: "Depende de lo que busques. Lo más pedido, cerca del mar o con cochera, se reserva con bastante tiempo; si tus fechas son fijas, conviene empezar a buscar en la primavera.",
+      },
+      {
+        pregunta: "¿Me devuelven la seña si cancelo?",
+        respuesta: "Depende de lo que hayan acordado. Por eso es importante que las condiciones de cancelación queden por escrito antes de pagar. Si no se dijo nada y hay un conflicto, consultá con un abogado.",
+      },
+      {
+        pregunta: "¿Puedo alquilar temporario mi departamento si el edificio no lo permite?",
+        respuesta: "Si el reglamento de copropiedad lo prohíbe, el consorcio puede reclamarlo. Leé el reglamento antes de publicar y, si tenés dudas sobre cómo interpretarlo, consultá con un abogado o con la administración.",
+      },
+    ],
+    relacionados: [
+      { href: "/alquiler-temporario", texto: "Alquileres temporarios en Mar del Plata" },
+      { href: "/barrios", texto: "Barrios de Mar del Plata" },
+      { href: "/guias/requisitos-para-alquilar-en-mar-del-plata", texto: "Requisitos para alquilar en Mar del Plata" },
+    ],
+  },
 ];
 
 // De la más nueva a la más vieja (las notas nuevas se agregan al final de la lista).

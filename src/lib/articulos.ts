@@ -63,6 +63,14 @@ export const articulos: Articulo[] = [
         pregunta: "¿Es obligatorio firmar boleto antes de la escritura?",
         respuesta: "No. Si está todo listo, se puede pasar de la reserva directamente a la escritura.",
       },
+      {
+        pregunta: "¿Para qué sirve el boleto de compraventa?",
+        respuesta: "Para dejar por escrito el precio, la forma de pago y la fecha de escritura mientras se junta el dinero, se tramita un crédito o se completan papeles. Protege a las dos partes hasta que se firma la escritura.",
+      },
+      {
+        pregunta: "¿Cómo se hace un boleto de compraventa?",
+        respuesta: "Lo redacta la inmobiliaria o el escribano con los datos de la reserva, lo revisan las dos partes y se firma, idealmente con firmas certificadas. No conviene usar un modelo bajado de internet sin que lo revise un profesional.",
+      },
     ],
     relacionados: [
       { href: "/venta", texto: "Propiedades en venta en Mar del Plata" },
@@ -74,7 +82,7 @@ export const articulos: Articulo[] = [
     slug: "seguro-de-caucion-alquiler",
     titulo: "Seguro de caución para alquilar: qué es, qué cubre y qué piden",
     descripcion:
-      "Qué es el seguro de caución para alquileres, qué cubre, qué requisitos pide y en qué se diferencia de la garantía propietaria.",
+      "Qué es el seguro de caución para alquileres, qué cubre, qué requisitos pide, cómo se paga y si se puede sacar sin recibo de sueldo.",
     publicado: "2026-12-09",
     secciones: [
       {
@@ -116,6 +124,18 @@ export const articulos: Articulo[] = [
       {
         pregunta: "¿Qué pasa si dejo de pagar con seguro de caución?",
         respuesta: "La aseguradora le paga al dueño y después te reclama a vos lo que pagó, con los gastos.",
+      },
+      {
+        pregunta: "¿El seguro de caución se paga una sola vez?",
+        respuesta: "Se paga una vez por contrato: en un solo pago al firmar o en cuotas, según la aseguradora. Si el contrato se renueva, se contrata una póliza nueva.",
+      },
+      {
+        pregunta: "¿Se puede sacar un seguro de caución sin recibo de sueldo?",
+        respuesta: "Sí, si podés demostrar ingresos de otra forma: monotributo, autónomos o, en algunas aseguradoras, sumando los ingresos de otra persona. Cada compañía tiene sus requisitos.",
+      },
+      {
+        pregunta: "¿Cómo se saca un seguro de caución para alquilar en Mar del Plata?",
+        respuesta: "Elegís la propiedad, confirmás con la inmobiliaria qué aseguradoras acepta el dueño, pedís la cotización con tu documentación y la aseguradora emite la póliza antes de firmar el contrato. Te pasamos los datos de las que se usan más.",
       },
     ],
     relacionados: [
@@ -176,7 +196,7 @@ export const articulos: Articulo[] = [
     slug: "que-son-las-expensas",
     titulo: "Qué son las expensas: ordinarias, extraordinarias y cómo se calculan",
     descripcion:
-      "Qué son las expensas, qué diferencia hay entre ordinarias y extraordinarias, quién las paga en un alquiler y qué mirar antes de comprar un departamento.",
+      "Qué son las expensas de un departamento, qué incluyen, qué diferencia hay entre ordinarias y extraordinarias y quién las paga en un alquiler.",
     publicado: "2026-12-15",
     secciones: [
       {
@@ -216,6 +236,10 @@ export const articulos: Articulo[] = [
       },
     ],
     preguntas: [
+      {
+        pregunta: "¿Qué incluyen las expensas de un departamento?",
+        respuesta: "Los gastos comunes del edificio: limpieza y luz de los pasillos, ascensor, encargado, seguro, administración y arreglos de las partes comunes. No incluyen la luz, el gas ni los impuestos de tu unidad, que se pagan aparte.",
+      },
       {
         pregunta: "¿Una casa paga expensas?",
         respuesta: "Una casa sola, no. Sí pagan los PH con partes comunes, los barrios cerrados y los complejos de dúplex, aunque en general con montos más bajos que un edificio con servicios.",

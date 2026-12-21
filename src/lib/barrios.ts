@@ -36,7 +36,7 @@ const datos: Array<Omit<Barrio, "slug">> = [
     descripcion:
       "La Perla está al norte del centro, sobre la costa. Combina departamentos frente al mar, casas y PH, y es una zona elegida tanto para vivir como para alquilar en temporada.",
     texto:
-      "El barrio La Perla de Mar del Plata tiene departamentos en venta a pocas cuadras de la playa, PH y casas. Por la cercanía al mar, muchas propiedades se alquilan bien en temporada.",
+      "El barrio La Perla de Mar del Plata tiene departamentos en venta a pocas cuadras de la playa, PH y casas. Por la cercanía al mar, muchas propiedades se alquilan bien en temporada. Si buscás una inmobiliaria en La Perla, te atendemos desde la oficina de Alberti 1550.",
   },
   {
     nombre: "Güemes",
@@ -60,7 +60,7 @@ const datos: Array<Omit<Barrio, "slug">> = [
     descripcion:
       "Los Troncos es un barrio residencial de casas y chalets con jardín, calles arboladas y poco tránsito, cerca de la costa sur.",
     texto:
-      "El barrio Los Troncos de Mar del Plata es de los más buscados para vivir en casa: hay casas y chalets en venta con jardín, en lotes amplios y calles arboladas. Si buscás una casa en Los Troncos, escribinos y te avisamos cuando entre una.",
+      "El barrio Los Troncos de Mar del Plata es de los más buscados para vivir en casa: hay casas y chalets en venta con jardín, en lotes amplios y calles arboladas. Si buscás una casa en venta en Los Troncos, escribinos y te avisamos cuando entre una.",
   },
   {
     nombre: "Stella Maris",
@@ -84,7 +84,7 @@ const datos: Array<Omit<Barrio, "slug">> = [
     descripcion:
       "Batán es una localidad del partido de General Pueyrredon, al oeste de la ciudad, con lotes, casas y propiedades de uso productivo.",
     texto:
-      "En Batán, dentro del partido de General Pueyrredon, hay casas, lotes, quintas y campos en venta, con terrenos más grandes y precios más bajos que en la ciudad.",
+      "En Batán, dentro del partido de General Pueyrredon, hay casas, lotes, quintas y campos en venta, con terrenos más grandes y precios más bajos que en la ciudad. Trabajamos como inmobiliaria en Batán para venta y alquiler: si tenés una propiedad ahí o buscás algo en la zona, escribinos.",
   },
 ];
 

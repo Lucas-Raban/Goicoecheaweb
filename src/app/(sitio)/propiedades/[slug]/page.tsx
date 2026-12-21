@@ -40,7 +40,9 @@ export async function generateMetadata({ params }: PageProps<"/propiedades/[slug
   // Arranca con tipo, barrio y dirección: así cada ficha tiene una descripción única aunque dos unidades
   // del mismo edificio compartan el texto.
   const texto = p.descripcion.replace(/\s+/g, " ").trim();
-  const descripcion = `${tituloSeo(p)}. ${p.direccion}.${texto ? ` ${texto}` : " Mar del Plata."}`;
+  // "Dirección, Mar del Plata": mucha gente busca la dirección con la ciudad (ej. "luro 3050 mar del plata").
+  const direccion = /mar del plata/i.test(p.direccion) ? p.direccion : `${p.direccion}, Mar del Plata`;
+  const descripcion = `${tituloSeo(p)}. ${direccion}.${texto ? ` ${texto}` : ""}`;
   return {
     // Sin el "| Goicoechea Propiedades" del final: el nombre ya sale arriba del resultado (WebSite en el
     // JSON-LD) y así el título entra entero en Google.

@@ -240,6 +240,8 @@ export default async function Inicio() {
               Vendemos, alquilamos y tasamos departamentos, casas, PH, locales y terrenos en el Centro, Plaza Mitre,
               Chauvin, La Perla, Güemes, Playa Grande, Los Troncos, Stella Maris, Batán y el resto de la ciudad. También
               tenemos alquileres temporarios para la temporada y departamentos en pozo en emprendimientos de la ciudad.
+              Si estás comparando inmobiliarias en Mar del Plata, pasá por Alberti 1550 o escribinos: te atiende la
+              misma persona de principio a fin.
             </p>
             <p className="mt-6 text-lg">
               {site.direccion.calle}

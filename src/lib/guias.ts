@@ -9,7 +9,7 @@ export const guias: Record<string, Guia> = {
   venta: {
     titulo: "Comprar una propiedad en Mar del Plata",
     parrafos: [
-      "En Goicoechea Propiedades, inmobiliaria en Mar del Plata, vendemos departamentos, casas, PH, locales, terrenos y galpones en la ciudad y alrededores. Acá ves todas las propiedades en venta en Mar del Plata que tenemos hoy, de monoambientes a casas con jardín. La oficina está en Alberti 1550, en Güemes, y trabajamos en todos los barrios de la ciudad: del Centro y Plaza Mitre a Playa Grande, Los Troncos, La Perla, Chauvin o Sierra de los Padres.",
+      "En Goicoechea Propiedades, inmobiliaria en Mar del Plata, vendemos departamentos, casas, PH, locales, terrenos y galpones en la ciudad y alrededores. Acá ves todas las propiedades en venta en Mar del Plata que tenemos hoy, de monoambientes a casas con jardín: venta de departamentos, casas, locales y terrenos con fotos reales. La oficina está en Alberti 1550, en Güemes, y trabajamos en todos los barrios de la ciudad: del Centro y Plaza Mitre a Playa Grande, Los Troncos, La Perla, Chauvin o Sierra de los Padres.",
       "Cada ficha tiene fotos reales, superficie, expensas cuando corresponde y la ubicación en el mapa. Muchas tienen video o recorrido 360, así podés descartar o elegir antes de ir a ver.",
       "Si buscás algo puntual, entrá directo a departamentos en venta, casas en venta, PH, terrenos, locales o cocheras en Mar del Plata desde la lista de tipos de arriba.",
       "Si querés vender, primero tasamos la propiedad sin costo para que salga a la venta con un precio realista.",
@@ -36,7 +36,7 @@ export const guias: Record<string, Guia> = {
   alquiler: {
     titulo: "Alquilar en Mar del Plata",
     parrafos: [
-      "Tenemos alquileres en Mar del Plata para vivir todo el año: departamentos en alquiler, casas y locales en distintos barrios de la ciudad. Antes de coordinar la visita te contamos el precio, las expensas, cómo se actualiza y qué garantías acepta el dueño, para que no pierdas tiempo.",
+      "Somos una inmobiliaria de alquileres en Mar del Plata y tenemos opciones para vivir todo el año: departamentos en alquiler, casas y locales en distintos barrios de la ciudad. Antes de coordinar la visita te contamos el precio, las expensas, cómo se actualiza y qué garantías acepta el dueño, para que no pierdas tiempo.",
       "La mayor parte del alquiler de departamentos en Mar del Plata está en el Centro, Plaza Mitre, Güemes y La Perla, cerca del trabajo, la facultad y el mar. Si buscás para la temporada de verano, mirá alquiler temporario.",
       "Si tenés una propiedad para alquilar, nos ocupamos de buscar inquilino, revisar las garantías, hacer el contrato y, si querés, de administrarlo.",
     ],
@@ -51,7 +51,7 @@ export const guias: Record<string, Guia> = {
       },
       {
         pregunta: "¿Cuánto dura el contrato y cómo se actualiza?",
-        respuesta: "Hoy el plazo, la moneda y la forma de actualización se acuerdan entre las partes. En cada propiedad te decimos qué propone el dueño antes de la visita.",
+        respuesta: "Hoy el plazo, la moneda y la forma de actualización se acuerdan entre las partes. Muchos contratos de vivienda se siguen haciendo a 24 meses, pero también hay más cortos. En cada propiedad te decimos qué propone el dueño antes de la visita.",
       },
       {
         pregunta: "¿Cuánto tengo que pagar para entrar?",
@@ -62,7 +62,7 @@ export const guias: Record<string, Guia> = {
   temporario: {
     titulo: "Alquiler temporario en Mar del Plata",
     parrafos: [
-      "Alquileres temporarios en Mar del Plata: departamentos y casas para vacaciones o estadías cortas, por semana, quincena o mes. Hay opciones cerca de la playa, en el Centro y en barrios más tranquilos.",
+      "Como inmobiliaria de alquiler temporario en Mar del Plata, tenemos departamentos y casas para vacaciones o estadías cortas, por semana, quincena o mes. Hay opciones cerca de la playa, en el Centro y en barrios más tranquilos.",
       "Enero y febrero son los meses más pedidos: para esas fechas conviene reservar con tiempo. Fuera de temporada hay más disponibilidad y mejores precios.",
     ],
     preguntas: [
@@ -177,7 +177,7 @@ export const guias: Record<string, Guia> = {
   "venta/terrenos": {
     titulo: "Terrenos en venta en Mar del Plata",
     parrafos: [
-      "Terrenos y lotes en venta en Mar del Plata y alrededores, para construir tu casa, un edificio o para uso productivo. En la ciudad hay lotes en barrios residenciales; en Sierra de los Padres, Batán y sobre las rutas se consiguen superficies más grandes.",
+      "Venta de terrenos y lotes en Mar del Plata y alrededores, para construir tu casa, un edificio o para uso productivo. En la ciudad hay lotes en barrios residenciales; en Sierra de los Padres, Batán y sobre las rutas se consiguen superficies más grandes.",
       "En cada ficha figuran las medidas y la superficie. Antes de comprar conviene revisar qué se puede construir según la zonificación y si el lote tiene los servicios.",
     ],
     preguntas: [

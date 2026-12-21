@@ -9,7 +9,7 @@ export const guias: Record<string, Guia> = {
   venta: {
     titulo: "Comprar una propiedad en Mar del Plata",
     parrafos: [
-      "En Goicoechea Propiedades, inmobiliaria en Mar del Plata, vendemos departamentos, casas, PH, locales, terrenos y galpones en la ciudad y alrededores. Acá ves todas las propiedades en venta en Mar del Plata que tenemos hoy, de monoambientes a casas con jardín: venta de departamentos, casas, locales y terrenos con fotos reales. La oficina está en Alberti 1550, en Güemes, y trabajamos en todos los barrios de la ciudad: del Centro y Plaza Mitre a Playa Grande, Los Troncos, La Perla, Chauvin o Sierra de los Padres.",
+      "En Goicoechea Propiedades, inmobiliaria en Mar del Plata, vendemos departamentos, casas, PH, locales, terrenos y galpones en la ciudad y alrededores. Acá ves todas las propiedades en venta en Mar del Plata que tenemos hoy, de monoambientes a casas con jardín: venta de departamentos, casas, locales y terrenos con fotos reales. La oficina está en Alberti 1550, en la zona del Aldrey, y trabajamos en todos los barrios de la ciudad: del Centro y Plaza Mitre a Playa Grande, Los Troncos, La Perla, Chauvin o Sierra de los Padres.",
       "Cada ficha tiene fotos reales, superficie, expensas cuando corresponde y la ubicación en el mapa. Muchas tienen video o recorrido 360, así podés descartar o elegir antes de ir a ver.",
       "Si buscás algo puntual, entrá directo a departamentos en venta, casas en venta, PH, terrenos, locales o cocheras en Mar del Plata desde la lista de tipos de arriba.",
       "Si querés vender, primero tasamos la propiedad sin costo para que salga a la venta con un precio realista.",

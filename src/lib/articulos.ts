@@ -16,7 +16,7 @@ export type Articulo = {
 export const articulos: Articulo[] = [
   {
     slug: "boleto-de-compraventa",
-    titulo: "Boleto de compraventa: qué es y cómo funciona",
+    titulo: "Boleto de compraventa: qué es, qué debe decir y qué revisar",
     descripcion:
       "Qué es el boleto de compraventa, qué incluye, en qué se diferencia de la escritura y qué revisar antes de firmarlo al comprar una propiedad.",
     publicado: "2026-12-09",
@@ -72,7 +72,7 @@ export const articulos: Articulo[] = [
   },
   {
     slug: "seguro-de-caucion-alquiler",
-    titulo: "Seguro de caución para alquilar: cómo funciona",
+    titulo: "Seguro de caución para alquilar: qué es, qué cubre y qué piden",
     descripcion:
       "Qué es el seguro de caución para alquileres, qué cubre, qué requisitos pide y en qué se diferencia de la garantía propietaria.",
     publicado: "2026-12-09",
@@ -174,7 +174,7 @@ export const articulos: Articulo[] = [
   },
   {
     slug: "que-son-las-expensas",
-    titulo: "Qué son las expensas y cómo se calculan",
+    titulo: "Qué son las expensas: ordinarias, extraordinarias y cómo se calculan",
     descripcion:
       "Qué son las expensas, qué diferencia hay entre ordinarias y extraordinarias, quién las paga en un alquiler y qué mirar antes de comprar un departamento.",
     publicado: "2026-12-15",

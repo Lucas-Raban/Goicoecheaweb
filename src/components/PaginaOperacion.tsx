@@ -14,17 +14,17 @@ import { GrillaPropiedades } from "./TarjetaPropiedad";
 const textos: Record<Operacion, { titulo: string; intro: string; foto: string }> = {
   venta: {
     titulo: "Propiedades en venta en Mar del Plata",
-    intro: "Departamentos, casas, PH, locales, terrenos y galpones en venta. Todas las fichas tienen fotos reales y muchas, video o tour 360.",
+    intro: "Departamentos en venta, casas, PH, locales, terrenos y galpones en Mar del Plata. Todas las fichas tienen fotos reales y muchas, video o tour 360.",
     foto: fotos.venta,
   },
   alquiler: {
     titulo: "Alquileres en Mar del Plata",
-    intro: "Departamentos, casas y locales en alquiler anual. Te explicamos requisitos, garantías y costos de entrada antes de visitar.",
+    intro: "Departamentos en alquiler, casas y locales con contrato anual en Mar del Plata. Te explicamos requisitos, garantías y costos de entrada antes de visitar.",
     foto: fotos.alquiler,
   },
   temporario: {
     titulo: "Alquiler temporario en Mar del Plata",
-    intro: "Departamentos y casas por semana, quincena o mes. Para enero y febrero conviene reservar con anticipación.",
+    intro: "Alquileres temporarios de departamentos y casas por semana, quincena o mes. Para enero y febrero conviene reservar con anticipación.",
     foto: fotos.temporario,
   },
 };

@@ -14,25 +14,25 @@ const operaciones = [
   {
     etiqueta: "Venta",
     titulo: "Propiedades en venta",
-    texto: "Departamentos, casas, PH, locales, terrenos, galpones y campos.",
+    texto: "Departamentos y casas en venta en Mar del Plata, PH, locales, terrenos, galpones y campos.",
     href: "/venta",
   },
   {
     etiqueta: "Alquiler",
     titulo: "Alquileres anuales",
-    texto: "Para vivir o para tu negocio, con contrato por escrito desde el primer día.",
+    texto: "Alquileres en Mar del Plata para vivir o para tu negocio, con contrato por escrito desde el primer día.",
     href: "/alquiler",
   },
   {
     etiqueta: "Temporario",
     titulo: "Alquiler temporario",
-    texto: "Por semana, quincena o mes. En temporada conviene consultar con tiempo.",
+    texto: "Alquiler temporario en Mar del Plata por semana, quincena o mes. En temporada conviene consultar con tiempo.",
     href: "/alquiler-temporario",
   },
   {
     etiqueta: "Emprendimientos",
     titulo: "Emprendimientos",
-    texto: "Edificios en pozo y en construcción, con anticipo y cuotas.",
+    texto: "Departamentos en pozo y en construcción en Mar del Plata, con anticipo y cuotas.",
     href: "/emprendimientos",
   },
 ];
@@ -161,7 +161,7 @@ export default async function Inicio() {
           <div className="grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
             <div>
               <h2 className="font-titulo text-4xl leading-[1.05] font-bold tracking-[-0.01em] md:text-5xl">Barrios donde trabajamos</h2>
-              <p className="mt-4 max-w-lg text-white/75">Tomamos propiedades en toda la ciudad y alrededores.</p>
+              <p className="mt-4 max-w-lg text-white/75">Propiedades en venta y alquiler en los barrios de Mar del Plata y alrededores.</p>
             </div>
             <Link href="/barrios" className="group inline-flex items-center gap-3 font-bold">
               <span className="border-b border-white pb-1">Todos los barrios</span>
@@ -236,10 +236,12 @@ export default async function Inicio() {
             <h2 className="font-titulo text-4xl leading-[1.05] font-bold tracking-[-0.01em] md:text-5xl">Pasá por la oficina</h2>
             {/* Texto local para Google: qué hace la inmobiliaria y dónde, dicho como lo buscaría alguien. */}
             <p className="mt-6 max-w-lg text-gris">
-              Goicoechea Propiedades es una inmobiliaria de Mar del Plata ({site.registro}). Vendemos, alquilamos y
-              tasamos departamentos, casas, PH, locales y terrenos en el Centro, Plaza Mitre, Chauvin, La Perla, Güemes,
-              Playa Grande, Los Troncos y el resto de la ciudad. También tenemos alquileres temporarios para la temporada
-              y unidades en emprendimientos en pozo.
+              Goicoechea Propiedades es una inmobiliaria en Mar del Plata ({site.registro}).
+              Vendemos, alquilamos y tasamos departamentos, casas, PH, locales y terrenos en el Centro, Plaza Mitre,
+              Chauvin, La Perla, Güemes, Playa Grande, Los Troncos, Stella Maris, Batán y el resto de la ciudad. También
+              tenemos alquileres temporarios para la temporada y departamentos en pozo en emprendimientos de la ciudad.
+              Si estás comparando inmobiliarias en Mar del Plata, pasá por Alberti 1550 o escribinos: te atiende la
+              misma persona de principio a fin.
             </p>
             <p className="mt-6 text-lg">
               {site.direccion.calle}

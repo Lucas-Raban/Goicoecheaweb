@@ -28,7 +28,8 @@ export async function generateMetadata({ params }: PageProps<"/barrios/[barrio]"
   const barrio = buscarBarrio((await params).barrio);
   if (!barrio) return {};
   return {
-    title: `Propiedades en ${barrio.nombre}, Mar del Plata`,
+    // Arranca con "Barrio X, Mar del Plata", que es como lo busca la gente ("barrio los troncos mar del plata").
+    title: `${barrio.slug === "centro" ? "Centro de Mar del Plata" : `Barrio ${barrio.nombre}, Mar del Plata`}: propiedades en venta y alquiler`,
     description: descripcionBarrio(barrio.nombre, barrio.descripcion),
     alternates: { canonical: `/barrios/${barrio.slug}` },
   };
@@ -85,6 +86,14 @@ export default async function PaginaBarrio({ params }: PageProps<"/barrios/[barr
               </div>
             );
           })}
+        </div>
+      </section>
+      <section className="border-t border-borde">
+        <div className="mx-auto max-w-7xl px-4 py-16 md:px-8">
+          <h2 className="font-titulo text-3xl font-bold">
+            {barrio.slug === "centro" ? "Vivir en el Centro de Mar del Plata" : `Barrio ${barrio.nombre}, Mar del Plata`}
+          </h2>
+          <p className="mt-6 max-w-3xl text-gris">{barrio.texto}</p>
         </div>
       </section>
       {resumen.length > 0 && (

@@ -16,7 +16,7 @@ export type Articulo = {
 export const articulos: Articulo[] = [
   {
     slug: "boleto-de-compraventa",
-    titulo: "Boleto de compraventa: qué es y cómo funciona",
+    titulo: "Boleto de compraventa: qué es, qué debe decir y qué revisar",
     descripcion:
       "Qué es el boleto de compraventa, qué incluye, en qué se diferencia de la escritura y qué revisar antes de firmarlo al comprar una propiedad.",
     publicado: "2026-12-09",
@@ -63,6 +63,14 @@ export const articulos: Articulo[] = [
         pregunta: "¿Es obligatorio firmar boleto antes de la escritura?",
         respuesta: "No. Si está todo listo, se puede pasar de la reserva directamente a la escritura.",
       },
+      {
+        pregunta: "¿Para qué sirve el boleto de compraventa?",
+        respuesta: "Para dejar por escrito el precio, la forma de pago y la fecha de escritura mientras se junta el dinero, se tramita un crédito o se completan papeles. Protege a las dos partes hasta que se firma la escritura.",
+      },
+      {
+        pregunta: "¿Cómo se hace un boleto de compraventa?",
+        respuesta: "Lo redacta la inmobiliaria o el escribano con los datos de la reserva, lo revisan las dos partes y se firma, idealmente con firmas certificadas. No conviene usar un modelo bajado de internet sin que lo revise un profesional.",
+      },
     ],
     relacionados: [
       { href: "/venta", texto: "Propiedades en venta en Mar del Plata" },
@@ -72,9 +80,9 @@ export const articulos: Articulo[] = [
   },
   {
     slug: "seguro-de-caucion-alquiler",
-    titulo: "Seguro de caución para alquilar: cómo funciona",
+    titulo: "Seguro de caución para alquilar: qué es, qué cubre y qué piden",
     descripcion:
-      "Qué es el seguro de caución para alquileres, qué cubre, qué requisitos pide y en qué se diferencia de la garantía propietaria.",
+      "Qué es el seguro de caución para alquileres, qué cubre, qué requisitos pide, cómo se paga y si se puede sacar sin recibo de sueldo.",
     publicado: "2026-12-09",
     secciones: [
       {
@@ -116,6 +124,18 @@ export const articulos: Articulo[] = [
       {
         pregunta: "¿Qué pasa si dejo de pagar con seguro de caución?",
         respuesta: "La aseguradora le paga al dueño y después te reclama a vos lo que pagó, con los gastos.",
+      },
+      {
+        pregunta: "¿El seguro de caución se paga una sola vez?",
+        respuesta: "Se paga una vez por contrato: en un solo pago al firmar o en cuotas, según la aseguradora. Si el contrato se renueva, se contrata una póliza nueva.",
+      },
+      {
+        pregunta: "¿Se puede sacar un seguro de caución sin recibo de sueldo?",
+        respuesta: "Sí, si podés demostrar ingresos de otra forma: monotributo, autónomos o, en algunas aseguradoras, sumando los ingresos de otra persona. Cada compañía tiene sus requisitos.",
+      },
+      {
+        pregunta: "¿Cómo se saca un seguro de caución para alquilar en Mar del Plata?",
+        respuesta: "Elegís la propiedad, confirmás con la inmobiliaria qué aseguradoras acepta el dueño, pedís la cotización con tu documentación y la aseguradora emite la póliza antes de firmar el contrato. Te pasamos los datos de las que se usan más.",
       },
     ],
     relacionados: [
@@ -172,7 +192,205 @@ export const articulos: Articulo[] = [
       { href: "/alquiler-temporario", texto: "Alquiler temporario" },
     ],
   },
+  {
+    slug: "que-son-las-expensas",
+    titulo: "Qué son las expensas: ordinarias, extraordinarias y cómo se calculan",
+    descripcion:
+      "Qué son las expensas de un departamento, qué incluyen, qué diferencia hay entre ordinarias y extraordinarias y quién las paga en un alquiler.",
+    publicado: "2026-12-15",
+    secciones: [
+      {
+        titulo: "Qué son las expensas",
+        parrafos: [
+          "Las expensas son lo que paga cada unidad de un edificio o de un PH para cubrir los gastos comunes: la limpieza y la luz de los pasillos, el ascensor, el encargado, el seguro del edificio, la administración y los arreglos de las partes que son de todos.",
+          "Las cobra el consorcio, que es el conjunto de propietarios, a través de un administrador. Cada mes llega una liquidación con el detalle de lo que se gastó y lo que le toca pagar a cada unidad.",
+        ],
+      },
+      {
+        titulo: "Ordinarias y extraordinarias",
+        parrafos: [
+          "Las ordinarias son los gastos de todos los meses para que el edificio funcione: sueldos, servicios comunes, mantenimiento, abono del ascensor. Las extraordinarias son gastos puntuales que decide el consorcio, como pintar la fachada, cambiar el ascensor, impermeabilizar la terraza o armar un fondo de reserva.",
+          "En la liquidación aparecen separadas. Si vas a alquilar o a comprar, pedí ver las últimas liquidaciones: te dicen cuánto se paga de verdad y si hay obras aprobadas que todavía no se cobraron.",
+        ],
+      },
+      {
+        titulo: "Cómo se calcula lo que paga cada unidad",
+        parrafos: [
+          "No pagan todos lo mismo. El reglamento de copropiedad le asigna a cada unidad un porcentaje, que suele depender de su superficie y su ubicación, y ese porcentaje se aplica sobre el total de gastos del mes. Un departamento grande paga más que un monoambiente del mismo edificio.",
+          "Lo que más mueve el monto son los servicios del edificio. Un edificio con encargado que vive ahí, pileta, cocheras con portón automático o varios ascensores tiene expensas más altas que uno chico sin amenities. En Mar del Plata pasa mucho con los edificios frente al mar: el salitre obliga a mantener fachadas y carpinterías más seguido.",
+        ],
+      },
+      {
+        titulo: "Quién las paga en un alquiler",
+        parrafos: [
+          "Lo habitual es que el inquilino pague las ordinarias y el propietario las extraordinarias, porque estas últimas mejoran o conservan algo que es del dueño. De todas formas, lo que vale es lo que diga el contrato, así que leé bien esa cláusula antes de firmar.",
+          "Cuando compares alquileres, sumá el alquiler y las expensas. Dos departamentos con el mismo precio pueden tener una diferencia grande en el total que pagás cada mes.",
+        ],
+      },
+      {
+        titulo: "Qué mirar si vas a comprar",
+        parrafos: [
+          "Las deudas de expensas quedan atadas a la unidad, no a la persona. Por eso, antes de escriturar, el escribano pide al administrador un certificado de deuda para asegurarse de que el departamento se entrega al día. También conviene preguntar si hay juicios contra el consorcio o obras grandes en carpeta.",
+          "En Goicoechea Propiedades cargamos el valor de las expensas en cada ficha, y en el buscador podés filtrar por expensas máximas para ver solo lo que entra en tu presupuesto.",
+        ],
+      },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Qué incluyen las expensas de un departamento?",
+        respuesta: "Los gastos comunes del edificio: limpieza y luz de los pasillos, ascensor, encargado, seguro, administración y arreglos de las partes comunes. No incluyen la luz, el gas ni los impuestos de tu unidad, que se pagan aparte.",
+      },
+      {
+        pregunta: "¿Una casa paga expensas?",
+        respuesta: "Una casa sola, no. Sí pagan los PH con partes comunes, los barrios cerrados y los complejos de dúplex, aunque en general con montos más bajos que un edificio con servicios.",
+      },
+      {
+        pregunta: "¿Qué pasa si compro un departamento con expensas atrasadas?",
+        respuesta: "La deuda sigue con la unidad, así que el consorcio se la puede reclamar al nuevo dueño. Por eso se pide el certificado de deuda antes de escriturar y, si hay saldo, se cancela en la operación. Si tenés dudas sobre tu caso, consultalo con el escribano.",
+      },
+      {
+        pregunta: "¿Las expensas se pueden bajar?",
+        respuesta: "Las decide la asamblea de propietarios, así que solo se bajan si el consorcio aprueba recortar gastos o cambiar servicios. Un inquilino no las puede modificar, pero sí pedir ver las liquidaciones.",
+      },
+    ],
+    relacionados: [
+      { href: "/venta/departamentos", texto: "Departamentos en venta en Mar del Plata" },
+      { href: "/alquiler", texto: "Alquileres en Mar del Plata" },
+      { href: "/guias/requisitos-para-alquilar-en-mar-del-plata", texto: "Requisitos para alquilar en Mar del Plata" },
+    ],
+  },
+  {
+    slug: "como-funciona-un-credito-hipotecario",
+    titulo: "Cómo funciona un crédito hipotecario",
+    descripcion:
+      "Qué es un crédito hipotecario, qué parte de la compra financia el banco, qué te piden para aprobarlo y cómo se firma la escritura con hipoteca.",
+    publicado: "2026-12-17",
+    secciones: [
+      {
+        titulo: "Qué es un crédito hipotecario",
+        parrafos: [
+          "Es un préstamo que te da un banco para comprar, construir o ampliar una vivienda, y que se devuelve en cuotas durante muchos años. La diferencia con otros préstamos es la garantía: la propiedad que comprás queda hipotecada a favor del banco hasta que terminás de pagar.",
+          "Mientras tanto, la casa o el departamento es tuyo. Vivís ahí, lo podés alquilar según lo que permita el contrato del crédito y figura a tu nombre en la escritura. La hipoteca es una anotación en el registro que se levanta cuando cancelás la deuda.",
+        ],
+      },
+      {
+        titulo: "Qué parte de la compra financia el banco",
+        parrafos: [
+          "El banco no presta el total. Tasa la propiedad por su cuenta y financia una parte de ese valor o del precio de compra, el que sea menor. El resto lo tenés que poner vos, junto con los gastos de escritura, la comisión inmobiliaria y lo que cobre el propio banco por tasar y otorgar el crédito.",
+          "Cada banco tiene su línea y sus condiciones, y cambian seguido: el porcentaje que financia, el plazo, si la cuota es fija o se ajusta, si es solo para vivienda única. Antes de salir a buscar, conviene hacer la simulación en dos o tres bancos para saber con cuánto ahorro propio necesitás contar.",
+        ],
+      },
+      {
+        titulo: "Qué te piden para aprobarlo",
+        parrafos: [
+          "Lo primero que mira el banco es cuánto ganás y de qué forma. La cuota no puede pasar de una parte de tus ingresos, así que eso define el monto máximo. Te van a pedir recibos de sueldo o, si sos independiente, constancias de inscripción y declaraciones juradas, además de revisar tu historial en el sistema financiero.",
+          "Si los ingresos no alcanzan, muchos bancos aceptan sumar los de tu pareja o de un familiar como codeudor. Tener la cuenta sueldo en el mismo banco suele ayudar. La preaprobación te da una idea del monto, pero el crédito queda firme recién cuando el banco aprueba también la propiedad.",
+        ],
+      },
+      {
+        titulo: "La propiedad también tiene que pasar el filtro",
+        parrafos: [
+          "No cualquier inmueble es apto para crédito. El banco manda su tasador y su escribano revisa los títulos: la propiedad tiene que tener los planos aprobados, estar en condiciones de habitarse y no tener problemas de dominio. Una construcción sin declarar o un departamento sin subdivisión en propiedad horizontal pueden trabar la operación.",
+          "Por eso, si vas a comprar con crédito, decilo desde el principio. Le sirve al vendedor para saber que los plazos son más largos que en una compra al contado, y te sirve a vos para no reservar algo que después el banco no acepta.",
+        ],
+      },
+      {
+        titulo: "Cómo se firma la compra",
+        parrafos: [
+          "La escritura con crédito se hace en un solo acto: el vendedor te transfiere la propiedad, el banco desembolsa el préstamo y, en el mismo momento, se constituye la hipoteca. En general el escribano lo designa el banco. Entre la reserva y la escritura pasan más semanas que en una compra sin financiación, porque hay que esperar la tasación y la aprobación final.",
+          "Las condiciones de cada crédito, las tasas y los costos cambian, así que pedí siempre la información actualizada en el banco y consultá con el escribano lo que tenga que ver con tu caso. En Goicoechea Propiedades te podemos indicar qué propiedades de nuestra cartera están en condiciones de venderse con crédito.",
+        ],
+      },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Puedo usar un crédito hipotecario para comprar en pozo?",
+        respuesta: "En general no, porque el banco necesita una propiedad terminada y escriturable como garantía. Algunas líneas financian la construcción o la compra de unidades a estrenar, pero cada banco define sus condiciones.",
+      },
+      {
+        pregunta: "¿Puedo vender una propiedad que tiene hipoteca?",
+        respuesta: "Sí. Lo habitual es cancelar el saldo del crédito con el dinero de la venta en el momento de escriturar, y el escribano se ocupa de levantar la hipoteca. Conviene pedir antes al banco el monto exacto que falta pagar.",
+      },
+      {
+        pregunta: "¿Qué pasa si dejo de pagar las cuotas?",
+        respuesta: "El banco puede reclamar la deuda y, como último recurso, ejecutar la hipoteca. Si ves que vas a tener problemas para pagar, hablá con el banco antes de atrasarte y consultá con un abogado si hace falta.",
+      },
+    ],
+    relacionados: [
+      { href: "/venta", texto: "Propiedades en venta en Mar del Plata" },
+      { href: "/guias/boleto-de-compraventa", texto: "Boleto de compraventa: qué es y cómo funciona" },
+      { href: "/tasaciones", texto: "Tasaciones" },
+    ],
+  },
+  {
+    slug: "alquiler-temporario-en-mar-del-plata",
+    titulo: "Alquiler temporario en Mar del Plata: qué tener en cuenta",
+    descripcion:
+      "Consejos para alquilar temporario en Mar del Plata: cuándo reservar, qué preguntar, cómo pagar la seña sin riesgos y qué conviene si sos propietario.",
+    publicado: "2026-12-21",
+    secciones: [
+      {
+        titulo: "Cuándo conviene reservar",
+        parrafos: [
+          "En Mar del Plata la demanda se concentra en enero, febrero y los fines de semana largos. Para esas fechas, lo que está cerca de la playa o tiene cochera se reserva con semanas o meses de anticipación, y lo que queda libre a último momento suele ser lo que menos se ajusta a lo que buscabas.",
+          "Fuera de temporada pasa lo contrario: hay más oferta, se puede elegir con más calma y muchos propietarios aceptan estadías más cortas o más largas que en verano. Si tus fechas son flexibles, marzo y diciembre son buenos meses para conocer la ciudad con menos gente.",
+        ],
+      },
+      {
+        titulo: "Qué preguntar antes de reservar",
+        parrafos: [
+          "Pedí la dirección exacta o, al menos, la cuadra, para saber a cuánto queda la playa y qué tenés cerca. Preguntá cuántas personas entran de verdad (no es lo mismo una cama que un sillón cama), si hay ropa de cama y toallas, si hay cochera o dónde se estaciona, si el edificio tiene ascensor y si se aceptan mascotas.",
+          "También conviene saber el horario de entrada y salida, si hay wifi y calefacción o aire acondicionado, y qué está incluido en el precio: limpieza final, servicios, cochera. Que te manden fotos actuales de todos los ambientes, no solo del living.",
+        ],
+      },
+      {
+        titulo: "Seña, depósito y contrato",
+        parrafos: [
+          "Lo habitual es pagar una seña para reservar y el resto al llegar, más un depósito en garantía que se devuelve al irte si la unidad queda como la recibiste. Antes de transferir, confirmá que quien publica es el dueño o una inmobiliaria matriculada: pedí el nombre completo, buscá el aviso en más de un lugar y desconfiá de precios muy por debajo del resto o de apuros para que pagues ya.",
+          "Aunque sea por pocos días, pedí algo por escrito con las fechas, la cantidad de personas, el precio total, lo que pagaste de seña, el monto del depósito y qué pasa si alguno cancela. Guardá los comprobantes de cada pago.",
+        ],
+      },
+      {
+        titulo: "Al llegar y al irte",
+        parrafos: [
+          "Cuando entres, recorré la unidad con quien te entrega las llaves y avisá en el momento si algo no funciona o está roto. Unas fotos con fecha te ahorran discusiones al momento de recuperar el depósito.",
+          "Al irte, dejá todo como lo encontraste y acordá cómo y cuándo te devuelven el depósito. Si hubo algún daño, es mejor hablarlo ahí que por mensaje días después.",
+        ],
+      },
+      {
+        titulo: "Si sos propietario",
+        parrafos: [
+          "Antes de publicar, revisá que el reglamento del edificio permita el alquiler temporario y que la unidad esté en condiciones: lo que se rompe en plena temporada es difícil de arreglar a tiempo. Fotos reales y una descripción honesta evitan reclamos y malas reseñas.",
+          "Hacé un inventario de lo que hay en la unidad, pedí los datos de quienes se alojan y dejá por escrito las condiciones de la estadía y del depósito. Lo que tenga que ver con impuestos, habilitaciones o un contrato puntual consultalo con un contador o un abogado, porque depende de cada caso. En Goicoechea Propiedades nos podemos ocupar de publicar tu propiedad, atender las consultas y las reservas y entregar las llaves.",
+        ],
+      },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Cuánta anticipación hace falta para alquilar en enero?",
+        respuesta: "Depende de lo que busques. Lo más pedido, cerca del mar o con cochera, se reserva con bastante tiempo; si tus fechas son fijas, conviene empezar a buscar en la primavera.",
+      },
+      {
+        pregunta: "¿Me devuelven la seña si cancelo?",
+        respuesta: "Depende de lo que hayan acordado. Por eso es importante que las condiciones de cancelación queden por escrito antes de pagar. Si no se dijo nada y hay un conflicto, consultá con un abogado.",
+      },
+      {
+        pregunta: "¿Puedo alquilar temporario mi departamento si el edificio no lo permite?",
+        respuesta: "Si el reglamento de copropiedad lo prohíbe, el consorcio puede reclamarlo. Leé el reglamento antes de publicar y, si tenés dudas sobre cómo interpretarlo, consultá con un abogado o con la administración.",
+      },
+    ],
+    relacionados: [
+      { href: "/alquiler-temporario", texto: "Alquileres temporarios en Mar del Plata" },
+      { href: "/barrios", texto: "Barrios de Mar del Plata" },
+      { href: "/guias/requisitos-para-alquilar-en-mar-del-plata", texto: "Requisitos para alquilar en Mar del Plata" },
+    ],
+  },
 ];
+
+// De la más nueva a la más vieja (las notas nuevas se agregan al final de la lista).
+export function articulosRecientes() {
+  return [...articulos].sort((a, b) => b.publicado.localeCompare(a.publicado));
+}
 
 export function buscarArticulo(slug: string) {
   return articulos.find((a) => a.slug === slug);

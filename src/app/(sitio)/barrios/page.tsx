@@ -49,7 +49,7 @@ export default function Barrios() {
               },
               {
                 pregunta: "¿Trabajan en todos los barrios?",
-                respuesta: "Sí, vendemos, alquilamos y tasamos en toda Mar del Plata y alrededores. La oficina está en Alberti 1550, en Güemes.",
+                respuesta: "Sí, vendemos, alquilamos y tasamos en toda Mar del Plata y alrededores. La oficina está en Alberti 1550, en la zona del Aldrey.",
               },
             ]}
           />

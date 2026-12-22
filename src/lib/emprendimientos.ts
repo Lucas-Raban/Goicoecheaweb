@@ -1,4 +1,5 @@
 import "server-only";
+import { cacheLife, cacheTag } from "next/cache";
 import { getPropiedades } from "./propiedades";
 import { getEmprendimientosPanel } from "./sanity";
 import { getEmprendimientosTokko } from "./tokko";
@@ -10,7 +11,12 @@ export async function getEmprendimientos() {
   return [...todos.filter((e) => e.destacado), ...todos.filter((e) => !e.destacado)];
 }
 
+// Caché propio por dirección, igual que getPropiedad: un emprendimiento cargado después de publicar la web
+// se arma con la lista al día.
 export async function getEmprendimiento(slug: string) {
+  "use cache";
+  cacheLife("minutes");
+  cacheTag("propiedades");
   return (await getEmprendimientos()).find((e) => e.slug === slug);
 }
 

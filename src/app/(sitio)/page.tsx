@@ -5,6 +5,7 @@ import { Buscador } from "@/components/Buscador";
 import { Equipo } from "@/components/Equipo";
 import { GrillaPropiedades } from "@/components/TarjetaPropiedad";
 import { VideoFondo } from "@/components/VideoFondo";
+import { articulosRecientes } from "@/lib/articulos";
 import { listaBarrios } from "@/lib/barrios";
 import { linkWhatsapp, site } from "@/lib/site";
 import { getPropiedades } from "@/lib/propiedades";
@@ -13,25 +14,25 @@ const operaciones = [
   {
     etiqueta: "Venta",
     titulo: "Propiedades en venta",
-    texto: "Departamentos, casas, PH, locales, terrenos, galpones y campos.",
+    texto: "Departamentos y casas en venta en Mar del Plata, PH, locales, terrenos, galpones y campos.",
     href: "/venta",
   },
   {
     etiqueta: "Alquiler",
     titulo: "Alquileres anuales",
-    texto: "Para vivir o para tu negocio, con contrato por escrito desde el primer día.",
+    texto: "Alquileres en Mar del Plata para vivir o para tu negocio, con contrato por escrito desde el primer día.",
     href: "/alquiler",
   },
   {
     etiqueta: "Temporario",
     titulo: "Alquiler temporario",
-    texto: "Por semana, quincena o mes. En temporada conviene consultar con tiempo.",
+    texto: "Alquiler temporario en Mar del Plata por semana, quincena o mes. En temporada conviene consultar con tiempo.",
     href: "/alquiler-temporario",
   },
   {
     etiqueta: "Emprendimientos",
     titulo: "Emprendimientos",
-    texto: "Edificios en pozo y en construcción, con anticipo y cuotas.",
+    texto: "Departamentos en pozo y en construcción en Mar del Plata, con anticipo y cuotas.",
     href: "/emprendimientos",
   },
 ];
@@ -50,8 +51,8 @@ export const metadata: Metadata = {
 
 export default async function Inicio() {
   const propiedades = await getPropiedades();
-  // getPropiedades ya trae las destacadas primero.
-  const destacadas = propiedades.slice(0, 6);
+  // Solo las marcadas como destacadas (estrella de Tokko o tilde del panel), de la más nueva a la más vieja.
+  const destacadas = propiedades.filter((p) => p.destacada).slice(0, 6);
 
   return (
     <>
@@ -160,7 +161,7 @@ export default async function Inicio() {
           <div className="grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
             <div>
               <h2 className="font-titulo text-4xl leading-[1.05] font-bold tracking-[-0.01em] md:text-5xl">Barrios donde trabajamos</h2>
-              <p className="mt-4 max-w-lg text-white/75">Tomamos propiedades en toda la ciudad y alrededores.</p>
+              <p className="mt-4 max-w-lg text-white/75">Propiedades en venta y alquiler en los barrios de Mar del Plata y alrededores.</p>
             </div>
             <Link href="/barrios" className="group inline-flex items-center gap-3 font-bold">
               <span className="border-b border-white pb-1">Todos los barrios</span>
@@ -191,6 +192,32 @@ export default async function Inicio() {
         </div>
       </section>
 
+      {/* Guías: las últimas notas, para que se vean desde el inicio */}
+      <section className="mx-auto max-w-7xl px-4 pt-24 md:px-8 md:pt-32">
+        <div className="grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
+          <div>
+            <h2 className="font-titulo text-4xl leading-[1.05] font-bold tracking-[-0.01em] md:text-5xl">Guías para comprar y alquilar</h2>
+            <p className="mt-4 max-w-lg text-gris">Lo que conviene saber antes de firmar, explicado en simple.</p>
+          </div>
+          <Link href="/guias" className="group inline-flex items-center gap-3 font-bold text-azul">
+            <span className="border-b border-azul pb-1">Todas las guías</span>
+            <Flecha className="transition group-hover:translate-x-1" />
+          </Link>
+        </div>
+        <ul className="mt-10 grid border-t border-borde md:grid-cols-3">
+          {articulosRecientes()
+            .slice(0, 3)
+            .map((a, i) => (
+              <li key={a.slug} className={`border-b border-borde md:border-b-0 ${i > 0 ? "md:border-l md:pl-8" : ""} md:pr-8`}>
+                <Link href={`/guias/${a.slug}`} className="group block py-8">
+                  <h3 className="font-titulo text-2xl font-bold group-hover:underline">{a.titulo}</h3>
+                  <p className="mt-3 text-gris">{a.descripcion}</p>
+                </Link>
+              </li>
+            ))}
+        </ul>
+      </section>
+
       {/* Equipo */}
       <section className="mx-auto max-w-7xl px-4 py-24 md:px-8 md:py-32">
         <div className="mb-14 grid gap-6 md:grid-cols-[1fr_1fr] md:items-end">
@@ -209,10 +236,12 @@ export default async function Inicio() {
             <h2 className="font-titulo text-4xl leading-[1.05] font-bold tracking-[-0.01em] md:text-5xl">Pasá por la oficina</h2>
             {/* Texto local para Google: qué hace la inmobiliaria y dónde, dicho como lo buscaría alguien. */}
             <p className="mt-6 max-w-lg text-gris">
-              Goicoechea Propiedades es una inmobiliaria de Mar del Plata ({site.registro}). Vendemos, alquilamos y
-              tasamos departamentos, casas, PH, locales y terrenos en el Centro, Plaza Mitre, Chauvin, La Perla, Güemes,
-              Playa Grande, Los Troncos y el resto de la ciudad. También tenemos alquileres temporarios para la temporada
-              y unidades en emprendimientos en pozo.
+              Goicoechea Propiedades es una inmobiliaria en Mar del Plata ({site.registro}).
+              Vendemos, alquilamos y tasamos departamentos, casas, PH, locales y terrenos en el Centro, Plaza Mitre,
+              Chauvin, La Perla, Güemes, Playa Grande, Los Troncos, Stella Maris, Batán y el resto de la ciudad. También
+              tenemos alquileres temporarios para la temporada y departamentos en pozo en emprendimientos de la ciudad.
+              Si estás comparando inmobiliarias en Mar del Plata, pasá por Alberti 1550 o escribinos: te atiende la
+              misma persona de principio a fin.
             </p>
             <p className="mt-6 text-lg">
               {site.direccion.calle}

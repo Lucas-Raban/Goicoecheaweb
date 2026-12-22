@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Encabezado } from "@/components/Encabezado";
 import { Migas } from "@/components/Migas";
-import { articulos } from "@/lib/articulos";
+import { articulosRecientes } from "@/lib/articulos";
 import { fotos } from "@/lib/fotos";
 
 export const metadata: Metadata = {
@@ -20,7 +20,7 @@ export default function Guias() {
       <section className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-20">
         <Migas items={[{ nombre: "Guías", href: "/guias" }]} />
         <ul className="mt-10 grid gap-x-10 border-t border-borde md:grid-cols-2">
-          {articulos.map((a) => (
+          {articulosRecientes().map((a) => (
             <li key={a.slug} className="border-b border-borde py-8">
               <Link href={`/guias/${a.slug}`} className="group block">
                 <h2 className="font-titulo text-3xl font-bold group-hover:underline">{a.titulo}</h2>

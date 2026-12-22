@@ -19,7 +19,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       .filter((t) => propiedades.some((p) => p.operaciones.some((o) => o.tipo === op) && esDelTipo(p.tipo, t.slug)))
       .map((t) => `${rutasOperacion[op]}/${t.slug}`),
   );
-  const fijas = ["", "/venta", "/alquiler", "/alquiler-temporario", "/emprendimientos", "/propiedades", "/barrios", "/tasaciones", "/nosotros", "/contacto", "/guias", ...articulos.map((a) => `/guias/${a.slug}`)];
+  const fijas = ["", "/venta", "/alquiler", "/alquiler-temporario", "/emprendimientos", "/propiedades", "/barrios", "/tasaciones", "/nosotros", "/contacto", "/guias", "/novedades", "/precios", ...articulos.map((a) => `/guias/${a.slug}`)];
 
   return [
     ...fijas.map((ruta) => ({

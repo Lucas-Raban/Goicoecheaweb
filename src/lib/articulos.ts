@@ -385,6 +385,69 @@ export const articulos: Articulo[] = [
       { href: "/guias/requisitos-para-alquilar-en-mar-del-plata", texto: "Requisitos para alquilar en Mar del Plata" },
     ],
   },
+  {
+    slug: "gastos-de-escrituracion",
+    titulo: "Gastos de escrituración: qué incluyen y quién paga cada cosa",
+    descripcion:
+      "Qué son los gastos de escrituración al comprar una propiedad en provincia de Buenos Aires: qué incluyen, quién los paga y cómo saber cuánto vas a gastar.",
+    publicado: "2026-12-24",
+    secciones: [
+      {
+        titulo: "Qué son los gastos de escrituración",
+        parrafos: [
+          "Son lo que cuesta pasar la propiedad a nombre del comprador, aparte del precio que se le paga al vendedor. Incluyen los honorarios del escribano, los impuestos que gravan la operación y los trámites que hacen falta para que la escritura sea válida y quede inscripta.",
+          "Es un número que mucha gente descubre tarde. Si estás calculando cuánto necesitás para comprar, sumalo desde el principio, junto con la comisión de la inmobiliaria y lo que vayas a gastar en la mudanza o en arreglos.",
+        ],
+      },
+      {
+        titulo: "Qué incluyen",
+        parrafos: [
+          "Los honorarios del escribano por el estudio de títulos y la escritura; el impuesto de sellos de la provincia; los certificados e informes que pide el escribano antes de firmar, como el de dominio, el de inhibición y los de deudas de impuestos y servicios; y la inscripción de la escritura en el Registro de la Propiedad.",
+          "Si comprás con crédito hipotecario, aparece otra escritura, la de la hipoteca, con sus propios honorarios y gastos. Y si hay que hacer trámites previos, como una subdivisión o un plano que no está aprobado, eso también tiene un costo que conviene conocer antes.",
+        ],
+      },
+      {
+        titulo: "Quién paga cada cosa",
+        parrafos: [
+          "Hay costumbres según la zona. En general, el comprador elige el escribano y paga sus honorarios, el vendedor se hace cargo de los certificados y de dejar la propiedad sin deudas, y algunos impuestos se reparten entre los dos. Pero son costumbres, no reglas fijas.",
+          "Lo que vale es lo que se acuerde, así que conviene que el boleto de compraventa diga con claridad quién paga cada gasto. Si no lo dice, después cada uno interpreta lo que le conviene y la discusión aparece justo antes de firmar.",
+        ],
+      },
+      {
+        titulo: "Cómo saber cuánto vas a pagar",
+        parrafos: [
+          "El monto depende del valor de la propiedad, del tipo de operación y de tu situación. Por ejemplo, algunos impuestos tienen exenciones o reducciones cuando se trata de la compra de una vivienda única, y eso puede cambiar bastante el total.",
+          "Lo más seguro es pedirle al escribano un presupuesto por escrito, con cada concepto separado, antes de firmar el boleto. Los porcentajes que circulan en internet sirven como idea, pero cambian con el tiempo y no contemplan tu caso.",
+        ],
+      },
+      {
+        titulo: "Cuándo y cómo se pagan",
+        parrafos: [
+          "Lo habitual es pagar los gastos el día de la escritura, junto con el saldo del precio. Preguntale al escribano en qué moneda y por qué medio los recibe, para no llegar ese día con una sorpresa.",
+          "Si vendés, pedí con tiempo las boletas de impuestos, expensas y servicios al día: si aparecen deudas, se descuentan del precio o hay que cancelarlas antes de firmar. En Goicoechea Propiedades te acompañamos desde la reserva hasta la escritura y coordinamos con el escribano para que los números estén claros desde el principio.",
+        ],
+      },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Puedo elegir el escribano si soy el comprador?",
+        respuesta: "En general sí: por costumbre lo propone el comprador, porque es quien paga sus honorarios. Si la compra es con crédito, el banco puede tener sus propios escribanos o condiciones.",
+      },
+      {
+        pregunta: "¿Los gastos de escrituración se pueden financiar?",
+        respuesta: "Por lo general se pagan aparte del crédito y el día de la firma. Consultalo con el banco y con el escribano antes de comprometerte, porque depende de cada línea de crédito.",
+      },
+      {
+        pregunta: "¿Qué pasa si el boleto no dice quién paga los gastos?",
+        respuesta: "Se recurre a la costumbre del lugar, pero eso deja margen para discusiones. Si ya firmaste y hay un desacuerdo, lo mejor es consultarlo con el escribano o con un abogado.",
+      },
+    ],
+    relacionados: [
+      { href: "/venta", texto: "Propiedades en venta en Mar del Plata" },
+      { href: "/guias/boleto-de-compraventa", texto: "Boleto de compraventa: qué es y qué revisar" },
+      { href: "/guias/como-funciona-un-credito-hipotecario", texto: "Cómo funciona un crédito hipotecario" },
+    ],
+  },
 ];
 
 // De la más nueva a la más vieja (las notas nuevas se agregan al final de la lista).

@@ -448,6 +448,69 @@ export const articulos: Articulo[] = [
       { href: "/guias/como-funciona-un-credito-hipotecario", texto: "Cómo funciona un crédito hipotecario" },
     ],
   },
+  {
+    slug: "tasacion-de-propiedades",
+    titulo: "Tasación de propiedades: qué es y cómo se hace",
+    descripcion:
+      "Qué es una tasación de propiedades, cómo se calcula el valor de una casa o departamento en Mar del Plata y qué conviene preparar antes de pedirla.",
+    publicado: "2026-12-28",
+    secciones: [
+      {
+        titulo: "Qué es una tasación",
+        parrafos: [
+          "Es la estimación de cuánto vale hoy una propiedad en el mercado, es decir, a qué precio se podría vender en un plazo razonable. No es lo que el dueño quisiera cobrar ni lo que pagó en su momento: es lo que un comprador está dispuesto a pagar por algo parecido en la misma zona.",
+          "Sirve para poner un precio de venta o de alquiler, pero también para una sucesión, un divorcio, una división entre herederos o para saber cuánto vale lo que tenés antes de decidir si vender o no.",
+        ],
+      },
+      {
+        titulo: "Cómo se calcula el valor",
+        parrafos: [
+          "El método más usado es comparar con propiedades similares: mismo barrio, tipo, superficie y estado. Se miran las que se vendieron hace poco y las que están publicadas, sabiendo que el precio de publicación no siempre es el de cierre. A partir de ahí se ajusta según lo que tiene de más o de menos la propiedad que se tasa.",
+          "En un terreno o en una propiedad que se va a reciclar o demoler, también pesa lo que se puede construir en ese lote según el código de la zona. Por eso dos casas parecidas en la misma cuadra pueden tener valores distintos.",
+        ],
+      },
+      {
+        titulo: "Qué se mira en la visita",
+        parrafos: [
+          "La ubicación dentro del barrio, la orientación y la luz, el estado de techos, aberturas e instalaciones, la distribución, la antigüedad y si tiene cochera, patio o balcón. En un departamento cuentan además el piso, si es frente o contrafrente, las expensas y el estado del edificio.",
+          "Por eso una tasación seria se hace viendo la propiedad. Las calculadoras online dan una idea general, pero no saben si la casa tiene humedad, si el living da al pulmón de manzana o si la cocina se renovó el año pasado.",
+        ],
+      },
+      {
+        titulo: "Qué conviene tener a mano",
+        parrafos: [
+          "La escritura o algún dato del título, los metros cubiertos y descubiertos, los planos si los tenés y las últimas boletas de impuestos y expensas. No es obligatorio para empezar, pero ayuda a que el valor sea más preciso.",
+          "Contá también lo que no se ve: una reparación pendiente, una ampliación que no está en los planos o una deuda. Es mejor que aparezca en la tasación y no cuando hay un comprador interesado y un escribano revisando los papeles.",
+        ],
+      },
+      {
+        titulo: "Tasación inmobiliaria y tasación oficial",
+        parrafos: [
+          "La que hace una inmobiliaria apunta al valor de mercado y se usa para salir a vender o alquilar. Para algunos trámites, como un crédito hipotecario o un juicio, el banco o el juzgado pueden pedir una tasación hecha por un profesional matriculado o por sus propios tasadores.",
+          "Si la necesitás para un trámite judicial, una sucesión o un crédito, preguntá antes qué tipo de tasación aceptan. En Goicoechea Propiedades hacemos tasaciones para venta y alquiler en Mar del Plata, visitando la propiedad y comparando con lo que se está vendiendo en la zona.",
+        ],
+      },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Cuánto tarda una tasación?",
+        respuesta: "La visita suele llevar menos de una hora. El informe con el valor puede tardar unos días, según si hace falta revisar planos o buscar ventas comparables en la zona.",
+      },
+      {
+        pregunta: "¿Conviene publicar por encima del valor de tasación?",
+        respuesta: "Un margen para negociar es habitual, pero si el precio queda muy lejos del mercado la propiedad recibe pocas consultas y pasa más tiempo publicada, lo que después termina bajando el precio.",
+      },
+      {
+        pregunta: "¿Cada cuánto conviene volver a tasar?",
+        respuesta: "Si la propiedad está a la venta y no hay consultas, o pasaron varios meses desde la última tasación, conviene revisarla. Los valores cambian con el mercado y con el estado de la propiedad.",
+      },
+    ],
+    relacionados: [
+      { href: "/tasaciones", texto: "Pedí la tasación de tu propiedad" },
+      { href: "/precios", texto: "Precios de propiedades en Mar del Plata" },
+      { href: "/guias/gastos-de-escrituracion", texto: "Gastos de escrituración: qué incluyen y quién paga" },
+    ],
+  },
 ];
 
 // De la más nueva a la más vieja (las notas nuevas se agregan al final de la lista).

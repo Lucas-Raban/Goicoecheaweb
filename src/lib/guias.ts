@@ -37,7 +37,7 @@ export const guias: Record<string, Guia> = {
     titulo: "Alquilar en Mar del Plata",
     parrafos: [
       "Somos una inmobiliaria de alquileres en Mar del Plata y tenemos opciones para vivir todo el año: departamentos en alquiler, casas y locales en distintos barrios de la ciudad. Antes de coordinar la visita te contamos el precio, las expensas, cómo se actualiza y qué garantías acepta el dueño, para que no pierdas tiempo.",
-      "La mayor parte del alquiler de departamentos en Mar del Plata está en el Centro, Plaza Mitre, Güemes y La Perla, cerca del trabajo, la facultad y el mar. Si buscás para la temporada de verano, mirá alquiler temporario.",
+      "La mayor parte del alquiler de departamentos en Mar del Plata está en el Centro, Plaza Mitre, Güemes y La Perla, cerca del trabajo, la facultad y el mar. Si venís a estudiar, mirá también el alquiler estudiantil.",
       "Si tenés una propiedad para alquilar, nos ocupamos de buscar inquilino, revisar las garantías, hacer el contrato y, si querés, de administrarlo.",
     ],
     preguntas: [
@@ -59,28 +59,28 @@ export const guias: Record<string, Guia> = {
       },
     ],
   },
-  temporario: {
-    titulo: "Alquiler temporario en Mar del Plata",
+  estudiantil: {
+    titulo: "Alquiler estudiantil en Mar del Plata",
     parrafos: [
-      "Como inmobiliaria de alquiler temporario en Mar del Plata, tenemos departamentos y casas para vacaciones o estadías cortas, por semana, quincena o mes. Hay opciones cerca de la playa, en el Centro y en barrios más tranquilos.",
-      "Enero y febrero son los meses más pedidos: para esas fechas conviene reservar con tiempo. Fuera de temporada hay más disponibilidad y mejores precios.",
+      "Si venís a estudiar a Mar del Plata, tenemos departamentos y monoambientes en alquiler para estudiantes, en barrios cerca de las facultades, del Centro y de las líneas de colectivo.",
+      "La mayoría de los estudiantes busca entre diciembre y marzo, antes de que empiecen las clases: en esos meses conviene consultar con tiempo.",
     ],
     preguntas: [
       {
-        pregunta: "¿Cómo se reserva?",
-        respuesta: "Nos escribís con las fechas y la cantidad de personas, te confirmamos disponibilidad y se reserva con una seña. El resto se paga al ingresar.",
+        pregunta: "¿Qué necesito para alquilar si soy estudiante?",
+        respuesta: "En general, tu documento y una garantía. Muchos estudiantes alquilan con la garantía o los ingresos de sus padres, o con seguro de caución. Cada dueño define qué acepta; te lo decimos en la primera consulta.",
       },
       {
-        pregunta: "¿Qué incluye el alquiler?",
-        respuesta: "Depende de cada propiedad: en la ficha figura si tiene ropa blanca, cochera, wifi o aire acondicionado. Si falta un dato, te lo confirmamos.",
+        pregunta: "¿Cuánto dura el contrato?",
+        respuesta: "Se acuerda con el dueño. Hay contratos por el año de cursada y otros más largos. En cada propiedad te decimos qué propone antes de la visita.",
       },
       {
-        pregunta: "¿Se puede alquilar por menos de una semana?",
-        respuesta: "Fuera de enero y febrero, muchas propiedades aceptan estadías más cortas. Consultanos por las fechas que necesitás.",
+        pregunta: "¿Puedo alquilar sin estar en Mar del Plata?",
+        respuesta: "Sí. Te mandamos fotos, video y los datos de la propiedad por WhatsApp, y la visita la puede hacer alguien de confianza o vos cuando llegues.",
       },
       {
-        pregunta: "¿Puedo poner mi propiedad en alquiler temporario con ustedes?",
-        respuesta: "Sí. Nos ocupamos de publicarla, atender las consultas, las reservas y la entrega de llaves.",
+        pregunta: "¿Puedo alquilar mi departamento a estudiantes con ustedes?",
+        respuesta: "Sí. Nos ocupamos de publicarlo, buscar inquilino, revisar las garantías y hacer el contrato.",
       },
     ],
   },

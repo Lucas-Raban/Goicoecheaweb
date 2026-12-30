@@ -48,7 +48,8 @@ type PropiedadPanel = MultimediaPanel & {
   _id: string;
   destacada?: boolean;
   titulo: string;
-  operacion: "venta" | "alquiler" | "temporario";
+  // "temporario" quedó de cuando existía la solapa Temporario: esas propiedades se muestran en Alquiler.
+  operacion: "venta" | "alquiler" | "estudiantil" | "temporario";
   tipo: string;
   direccion: string;
   barrio: string;
@@ -94,7 +95,7 @@ function normalizar(p: PropiedadPanel): Propiedad {
     id: `panel-${p._id}`,
     origen: "panel",
     slug: slugify(
-      [p.tipo, p.operacion, barrio, p.ambientes === 1 ? "monoambiente" : p.ambientes ? `${p.ambientes}-ambientes` : "", codigo]
+      [p.tipo, p.operacion === "temporario" ? "alquiler" : p.operacion, barrio, p.ambientes === 1 ? "monoambiente" : p.ambientes ? `${p.ambientes}-ambientes` : "", codigo]
         .filter(Boolean)
         .join("-"),
     ),
@@ -104,7 +105,7 @@ function normalizar(p: PropiedadPanel): Propiedad {
     barrio,
     barrioSlug: slugify(barrio),
     tipo: p.tipo,
-    operaciones: [{ tipo: p.operacion, precio, valor: visible, moneda: visible ? (p.moneda === "ARS" ? "ARS" : "USD") : null }],
+    operaciones: [{ tipo: p.operacion === "temporario" ? "alquiler" : p.operacion, precio, valor: visible, moneda: visible ? (p.moneda === "ARS" ? "ARS" : "USD") : null }],
     ambientes: p.ambientes ?? null,
     dormitorios: p.dormitorios ?? null,
     banos: p.banos ?? null,

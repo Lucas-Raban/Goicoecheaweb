@@ -1,5 +1,5 @@
 // Tipos y nombres compartidos entre el servidor y los componentes del navegador.
-export type Operacion = "venta" | "alquiler" | "temporario";
+export type Operacion = "venta" | "alquiler" | "estudiantil";
 export type Moneda = "USD" | "ARS";
 
 export type Propiedad = {
@@ -49,13 +49,13 @@ export type Multimediales = Pick<Propiedad, "direccion" | "fotos" | "videos" | "
 export const nombresOperacion: Record<Operacion, string> = {
   venta: "Venta",
   alquiler: "Alquiler",
-  temporario: "Alquiler temporario",
+  estudiantil: "Alquiler estudiantil",
 };
 
 export const rutasOperacion: Record<Operacion, string> = {
   venta: "/venta",
   alquiler: "/alquiler",
-  temporario: "/alquiler-temporario",
+  estudiantil: "/alquiler-estudiantil",
 };
 
 // Convierte links de YouTube o Vimeo al formato que se puede incrustar en la página.

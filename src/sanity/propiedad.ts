@@ -34,7 +34,7 @@ export const propiedad = defineType({
         list: [
           { title: "Venta", value: "venta" },
           { title: "Alquiler", value: "alquiler" },
-          { title: "Alquiler temporario", value: "temporario" },
+          { title: "Alquiler estudiantil", value: "estudiantil" },
         ],
         layout: "radio",
         direction: "horizontal",

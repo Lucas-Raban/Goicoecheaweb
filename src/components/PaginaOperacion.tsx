@@ -22,10 +22,10 @@ const textos: Record<Operacion, { titulo: string; intro: string; foto: string }>
     intro: "Departamentos en alquiler, casas y locales con contrato anual en Mar del Plata. Te explicamos requisitos, garantías y costos de entrada antes de visitar.",
     foto: fotos.alquiler,
   },
-  temporario: {
-    titulo: "Alquiler temporario en Mar del Plata",
-    intro: "Alquileres temporarios de departamentos y casas por semana, quincena o mes. Para enero y febrero conviene reservar con anticipación.",
-    foto: fotos.temporario,
+  estudiantil: {
+    titulo: "Alquiler estudiantil en Mar del Plata",
+    intro: "Departamentos y monoambientes para estudiantes que vienen a estudiar a Mar del Plata. Te contamos precio, expensas y requisitos antes de visitar.",
+    foto: fotos.estudiantil,
   },
 };
 
@@ -62,7 +62,7 @@ export async function PaginaOperacion({ operacion, ruta }: { operacion: Operacio
                 {tiposConPropiedades.map((t) => (
                   <li key={t.slug}>
                     <Link href={`${ruta}/${t.slug}`} className="underline-offset-4 hover:underline">
-                      {t.plural} en {operacion === "venta" ? "venta" : operacion === "alquiler" ? "alquiler" : "alquiler temporario"}
+                      {t.plural} en {operacion === "venta" ? "venta" : operacion === "alquiler" ? "alquiler" : "alquiler estudiantil"}
                     </Link>
                   </li>
                 ))}

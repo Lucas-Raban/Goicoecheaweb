@@ -35,7 +35,7 @@ const datosEstructurados = {
         { "@type": "City", name: "Mar del Plata" },
         ...barrios.map((b) => ({ "@type": "Place", name: `${b}, Mar del Plata` })),
       ],
-      knowsAbout: ["Venta de propiedades", "Alquiler de propiedades", "Alquiler temporario", "Tasación de propiedades", "Emprendimientos en pozo"],
+      knowsAbout: ["Venta de propiedades", "Alquiler de propiedades", "Alquiler estudiantil", "Tasación de propiedades", "Emprendimientos en pozo"],
       hasMap: mapa,
       priceRange: "$$",
       sameAs: [site.redes.instagram, site.redes.facebook, site.googleBusiness].filter(Boolean),

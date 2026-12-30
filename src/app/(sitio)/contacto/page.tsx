@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function Contacto() {
   return (
     <>
-      <Encabezado etiqueta="Contacto" titulo="Hablemos" foto={fotos.temporario}>
+      <Encabezado etiqueta="Contacto" titulo="Hablemos" foto={fotos.estudiantil}>
         <p>Si querés ver una propiedad, vender la tuya o tenés alguna duda, mandanos un mensaje y lo charlamos.</p>
       </Encabezado>
 

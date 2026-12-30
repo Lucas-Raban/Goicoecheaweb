@@ -189,7 +189,7 @@ export const articulos: Articulo[] = [
     relacionados: [
       { href: "/alquiler", texto: "Alquileres en Mar del Plata" },
       { href: "/guias/seguro-de-caucion-alquiler", texto: "Seguro de caución para alquilar" },
-      { href: "/alquiler-temporario", texto: "Alquiler temporario" },
+      { href: "/alquiler-estudiantil", texto: "Alquiler estudiantil" },
     ],
   },
   {
@@ -380,7 +380,7 @@ export const articulos: Articulo[] = [
       },
     ],
     relacionados: [
-      { href: "/alquiler-temporario", texto: "Alquileres temporarios en Mar del Plata" },
+      { href: "/alquiler", texto: "Alquileres en Mar del Plata" },
       { href: "/barrios", texto: "Barrios de Mar del Plata" },
       { href: "/guias/requisitos-para-alquilar-en-mar-del-plata", texto: "Requisitos para alquilar en Mar del Plata" },
     ],

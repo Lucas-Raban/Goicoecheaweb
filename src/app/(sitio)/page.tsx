@@ -24,10 +24,10 @@ const operaciones = [
     href: "/alquiler",
   },
   {
-    etiqueta: "Temporario",
-    titulo: "Alquiler temporario",
-    texto: "Alquiler temporario en Mar del Plata por semana, quincena o mes. En temporada conviene consultar con tiempo.",
-    href: "/alquiler-temporario",
+    etiqueta: "Estudiantil",
+    titulo: "Alquiler estudiantil",
+    texto: "Departamentos y monoambientes para estudiantes en Mar del Plata, cerca de las facultades y del transporte.",
+    href: "/alquiler-estudiantil",
   },
   {
     etiqueta: "Emprendimientos",
@@ -239,7 +239,7 @@ export default async function Inicio() {
               Goicoechea Propiedades es una inmobiliaria en Mar del Plata ({site.registro}).
               Vendemos, alquilamos y tasamos departamentos, casas, PH, locales y terrenos en el Centro, Plaza Mitre,
               Chauvin, La Perla, Güemes, Playa Grande, Los Troncos, Stella Maris, Batán y el resto de la ciudad. También
-              tenemos alquileres temporarios para la temporada y departamentos en pozo en emprendimientos de la ciudad.
+              tenemos alquileres para estudiantes y departamentos en pozo en emprendimientos de la ciudad.
               Si estás comparando inmobiliarias en Mar del Plata, pasá por Alberti 1550 o escribinos: te atiende la
               misma persona de principio a fin.
             </p>

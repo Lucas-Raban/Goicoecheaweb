@@ -13,8 +13,8 @@ import { Migas } from "./Migas";
 import { SinPropiedades } from "./SinPropiedades";
 import { GrillaPropiedades } from "./TarjetaPropiedad";
 
-const enOperacion: Record<Operacion, string> = { venta: "en venta", alquiler: "en alquiler", temporario: "en alquiler temporario" };
-const fotoOperacion: Record<Operacion, string> = { venta: fotos.venta, alquiler: fotos.alquiler, temporario: fotos.temporario };
+const enOperacion: Record<Operacion, string> = { venta: "en venta", alquiler: "en alquiler", estudiantil: "en alquiler estudiantil" };
+const fotoOperacion: Record<Operacion, string> = { venta: fotos.venta, alquiler: fotos.alquiler, estudiantil: fotos.estudiantil };
 
 export const parametrosTipos = () => listaTipos.map((t) => ({ tipo: t.slug }));
 

@@ -16,7 +16,7 @@ export function destinoFichaPerdida(slug: string, propiedades: { slug: string }[
   if (misma) return `/propiedades/${misma.slug}`;
 
   const partes = slug.split("-");
-  const operacion = (["temporario", "alquiler", "venta"] as Operacion[]).find((op) => partes.includes(op));
+  const operacion = (["estudiantil", "alquiler", "venta"] as Operacion[]).find((op) => partes.includes(op));
   const tipo = listaTipos.find((t) => slug.startsWith(`${slugify(t.tipo)}-`));
   if (operacion && tipo) return `${rutasOperacion[operacion]}/${tipo.slug}`;
   if (operacion) return rutasOperacion[operacion];

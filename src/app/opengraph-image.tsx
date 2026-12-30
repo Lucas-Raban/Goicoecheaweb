@@ -27,7 +27,7 @@ export default async function Image() {
         <img src={`data:image/png;base64,${logo.toString("base64")}`} width={640} height={138} alt="" />
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 64, fontWeight: 700 }}>Inmobiliaria en Mar del Plata</div>
-          <div style={{ marginTop: 20, fontSize: 32, opacity: 0.75 }}>Venta · Alquiler · Alquiler temporario · Tasaciones</div>
+          <div style={{ marginTop: 20, fontSize: 32, opacity: 0.75 }}>Venta · Alquiler · Alquiler estudiantil · Tasaciones</div>
           <div style={{ marginTop: 12, fontSize: 28, opacity: 0.6 }}>Alberti 1550, local 1 · 223 511-1816</div>
         </div>
       </div>

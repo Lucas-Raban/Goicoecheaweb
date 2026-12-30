@@ -10,7 +10,7 @@ import { buscarTipo, listaTipos } from "@/lib/tipos";
 const anteriores: Record<string, string> = {
   "/Venta": "/venta",
   "/Alquiler": "/alquiler",
-  "/Alquiler-temporario": "/alquiler-temporario",
+  "/Alquiler-temporario": "/alquiler",
   "/Departamentos": "/venta/departamentos",
   "/Casas": "/venta/casas",
   "/Terrenos": "/venta/terrenos",
@@ -29,7 +29,7 @@ function listadoAnterior(ruta: string) {
   const m = slugify(ruta).match(/^([a-z]+)-en-(venta|alquiler-temporario|alquiler)(?:-en-(.+))?$/);
   if (!m) return null;
   const [, tipoViejo, operacion, barrioViejo] = m;
-  const base = operacion === "venta" ? "/venta" : operacion === "alquiler" ? "/alquiler" : "/alquiler-temporario";
+  const base = operacion === "venta" ? "/venta" : "/alquiler";
   const tipo = listaTipos.find((t) => [t.slug, slugify(t.plural), slugify(t.tipo)].includes(tipoViejo));
   if (!tipo) return base;
   const barrio = barrioViejo ? buscarBarrio(barrioViejo) : undefined;
@@ -70,6 +70,9 @@ export async function proxy(request: NextRequest) {
   if (listado) return mover(request, listado);
 
   const [, seccion, a, b] = ruta.split("/");
+
+  // La solapa Temporario pasó a ser Estudiantil (2026-12-30): los temporarios se muestran en Alquiler.
+  if (seccion === "alquiler-temporario") return mover(request, ruta.replace("/alquiler-temporario", "/alquiler"));
 
   if (seccion === "propiedades" && a) {
     const d = await direcciones(request);
@@ -124,6 +127,7 @@ export const config = {
     "/emprendimientos/:slug",
     "/venta/:tipo/:barrio?",
     "/alquiler/:tipo/:barrio?",
-    "/alquiler-temporario/:tipo/:barrio?",
+    "/alquiler-estudiantil/:tipo/:barrio?",
+    "/alquiler-temporario/:path*",
   ],
 };

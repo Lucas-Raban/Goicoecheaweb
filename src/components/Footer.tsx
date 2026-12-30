@@ -9,7 +9,7 @@ export function Footer() {
         <div>
           <Image src="/marca/logo-blanco.png" alt={site.nombre} width={290} height={63} className="w-[290px] max-w-full" />
           <p className="mt-5 text-sm text-white/75">
-            Inmobiliaria en Mar del Plata. Venta, alquiler y alquiler temporario.
+            Inmobiliaria en Mar del Plata. Venta, alquiler y alquiler estudiantil.
           </p>
         </div>
 

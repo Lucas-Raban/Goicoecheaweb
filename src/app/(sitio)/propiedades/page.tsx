@@ -11,7 +11,7 @@ import { getPropiedades } from "@/lib/propiedades";
 export const metadata: Metadata = {
   title: "Propiedades en venta y alquiler en Mar del Plata",
   description:
-    "Departamentos, casas, locales y terrenos en venta, alquiler y alquiler temporario en Mar del Plata. Fotos, videos y recorridos 360.",
+    "Departamentos, casas, locales y terrenos en venta, alquiler y alquiler estudiantil en Mar del Plata. Fotos, videos y recorridos 360.",
   alternates: { canonical: "/propiedades" },
 };
 
@@ -21,7 +21,7 @@ export default async function Propiedades() {
   return (
     <>
       <Encabezado etiqueta="Propiedades" titulo="Propiedades en Mar del Plata" foto={fotos.venta}>
-        <p>Venta, alquiler y alquiler temporario de departamentos, casas, locales y terrenos.</p>
+        <p>Venta, alquiler y alquiler estudiantil de departamentos, casas, locales y terrenos.</p>
       </Encabezado>
       <section className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-20">
         <Migas items={[{ nombre: "Propiedades", href: "/propiedades" }]} />

@@ -52,7 +52,7 @@ function fila(nombre: string, href: string | null, propiedades: Propiedad[], ope
   };
 }
 
-const rutas: Record<Operacion, string> = { venta: "/venta", alquiler: "/alquiler", temporario: "/alquiler-temporario" };
+const rutas: Record<Operacion, string> = { venta: "/venta", alquiler: "/alquiler", estudiantil: "/alquiler-estudiantil" };
 
 function porTipo(propiedades: Propiedad[], operacion: Operacion) {
   return listaTipos.flatMap((t) => {

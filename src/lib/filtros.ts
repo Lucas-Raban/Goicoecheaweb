@@ -28,7 +28,7 @@ export function leerFiltros(params: { get(nombre: string): string | null }): Fil
   const operacion = params.get("operacion");
   const moneda = params.get("moneda");
   return {
-    operacion: operacion === "venta" || operacion === "alquiler" || operacion === "temporario" ? operacion : null,
+    operacion: operacion === "venta" || operacion === "alquiler" || operacion === "estudiantil" ? operacion : null,
     tipo: params.get("tipo") || null,
     barrio: params.get("barrio") || null,
     ambientes: leerNumero(params.get("ambientes")),
@@ -70,7 +70,7 @@ export function cumple(p: Propiedad, f: Filtros) {
   return true;
 }
 
-const nombresOp: Record<Operacion, string> = { venta: "en venta", alquiler: "en alquiler", temporario: "alquiler temporario" };
+const nombresOp: Record<Operacion, string> = { venta: "en venta", alquiler: "en alquiler", estudiantil: "alquiler estudiantil" };
 const plata = (n: number, m: Moneda) => `${m === "USD" ? "USD" : "$"} ${n.toLocaleString("es-AR")}`;
 
 // Resumen legible de lo que se filtró: "en venta, Casa, 3 ambientes, hasta USD 150.000".

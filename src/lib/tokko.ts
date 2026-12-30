@@ -31,6 +31,7 @@ type TokkoPropiedad = {
   development?: { id?: number } | null;
   producer?: { name?: string } | null;
   created_at?: string;
+  tags?: { name?: string }[];
 };
 
 const API = "https://www.tokkobroker.com/api/v1/";
@@ -40,10 +41,14 @@ function numero(v: unknown) {
   return Number.isFinite(n) && n > 0 ? n : null;
 }
 
-function tipoOperacion(nombre = ""): Operacion | null {
+// Tokko no tiene operación "estudiantil": se marca con una etiqueta que diga "Estudiantil" (o con esa palabra en
+// el título) sobre un alquiler. Los alquileres temporarios de Tokko se muestran como alquiler común.
+const esEstudiantil = (p: TokkoPropiedad) =>
+  [p.publication_title ?? "", ...(p.tags ?? []).map((t) => t.name ?? "")].some((texto) => /estudiant/i.test(texto));
+
+function tipoOperacion(nombre = "", estudiantil = false): Operacion | null {
   const n = nombre.toLowerCase();
-  if (n.includes("temporario")) return "temporario";
-  if (n.includes("alquiler")) return "alquiler";
+  if (n.includes("alquiler")) return estudiantil ? "estudiantil" : "alquiler";
   if (n.includes("venta")) return "venta";
   return null;
 }
@@ -59,9 +64,13 @@ const esTour = (url: string) => /matterport|kuula|roundme|360|tour/i.test(url);
 function normalizar(p: TokkoPropiedad): Propiedad {
   const tipo = p.type?.name ?? "Propiedad";
   const barrio = p.location?.name ?? "Mar del Plata";
+  const estudiantil = esEstudiantil(p);
+  const vistas = new Set<Operacion>();
   const operaciones = (p.operations ?? []).flatMap((op) => {
-    const t = tipoOperacion(op.operation_type);
-    if (!t) return [];
+    const t = tipoOperacion(op.operation_type, estudiantil);
+    // Alquiler y temporario de la misma propiedad terminan los dos en Alquiler: se muestra uno solo.
+    if (!t || vistas.has(t)) return [];
+    vistas.add(t);
     const oculto = p.web_price === false;
     const { currency, price } = op.prices?.[0] ?? {};
     const valor = oculto ? null : numero(price);

@@ -8,7 +8,7 @@ import { barrios } from "@/lib/site";
 const operaciones: { valor: Operacion; label: string }[] = [
   { valor: "venta", label: "Comprar" },
   { valor: "alquiler", label: "Alquilar" },
-  { valor: "temporario", label: "Temporario" },
+  { valor: "estudiantil", label: "Estudiantil" },
 ];
 
 const tipos = ["Departamento", "Casa", "PH", "Local", "Terreno", "Galpón", "Campo"];

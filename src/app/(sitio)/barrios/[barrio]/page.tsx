@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: PageProps<"/barrios/[barrio]"
   };
 }
 
-const orden: Operacion[] = ["venta", "alquiler", "temporario"];
+const orden: Operacion[] = ["venta", "alquiler", "estudiantil"];
 
 export default async function PaginaBarrio({ params }: PageProps<"/barrios/[barrio]">) {
   const barrio = buscarBarrio((await params).barrio);
@@ -117,7 +117,7 @@ export default async function PaginaBarrio({ params }: PageProps<"/barrios/[barr
                 {combinaciones.map((c) => (
                   <li key={c.ruta}>
                     <Link href={c.ruta} className="underline-offset-4 hover:underline">
-                      {c.tipo.plural} {c.operacion === "venta" ? "en venta" : c.operacion === "alquiler" ? "en alquiler" : "en alquiler temporario"} en {barrio.nombre}
+                      {c.tipo.plural} {c.operacion === "venta" ? "en venta" : c.operacion === "alquiler" ? "en alquiler" : "en alquiler estudiantil"} en {barrio.nombre}
                     </Link>
                   </li>
                 ))}

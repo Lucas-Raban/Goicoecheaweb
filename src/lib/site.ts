@@ -7,7 +7,7 @@ export const site = {
   // Mientras la web nueva esté en prueba no la indexamos, para no competir con la actual.
   indexar: process.env.NEXT_PUBLIC_INDEXAR === "true",
   descripcion:
-    "Inmobiliaria en Mar del Plata. Venta, alquiler y alquiler temporario de departamentos, casas, locales y terrenos. Pedí tu tasación.",
+    "Inmobiliaria en Mar del Plata. Venta, alquiler y alquiler estudiantil de departamentos, casas, locales y terrenos. Pedí tu tasación.",
   direccion: {
     calle: "Alberti 1550, local 1",
     ciudad: "Mar del Plata",
@@ -63,7 +63,7 @@ export const equipo: Asesor[] = [
 export const navegacion = [
   { href: "/venta", label: "Venta" },
   { href: "/alquiler", label: "Alquiler" },
-  { href: "/alquiler-temporario", label: "Temporario" },
+  { href: "/alquiler-estudiantil", label: "Estudiantil" },
   { href: "/emprendimientos", label: "Emprendimientos" },
   { href: "/tasaciones", label: "Tasaciones" },
   { href: "/guias", label: "Guías" },

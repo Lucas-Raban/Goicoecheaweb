@@ -511,6 +511,69 @@ export const articulos: Articulo[] = [
       { href: "/guias/gastos-de-escrituracion", texto: "Gastos de escrituración: qué incluyen y quién paga" },
     ],
   },
+  {
+    slug: "documentacion-para-vender-una-propiedad",
+    titulo: "Documentación para vender una propiedad: qué papeles preparar",
+    descripcion:
+      "Qué documentación hace falta para vender una casa o departamento en Mar del Plata, qué pide el escribano y qué conviene resolver antes de publicar.",
+    publicado: "2026-12-31",
+    secciones: [
+      {
+        titulo: "Por qué conviene ordenarla antes de publicar",
+        parrafos: [
+          "Cuando aparece un comprador, lo primero que hace su escribano es revisar el título y pedir certificados. Si en ese momento surge una deuda, un plano que no coincide o una sucesión sin terminar, la operación se demora semanas y a veces el comprador no espera.",
+          "Juntar los papeles antes de salir a vender te deja saber de entrada si hay algo para resolver y te permite responder rápido cuando alguien hace una oferta.",
+        ],
+      },
+      {
+        titulo: "El título y los datos de los dueños",
+        parrafos: [
+          "La base es la escritura que te hizo dueño, o al menos sus datos para que el escribano pida una copia si no la encontrás. También el documento de identidad de todos los titulares y su estado civil.",
+          "El estado civil importa más de lo que parece. Si compraste estando casado, aunque la propiedad esté a tu nombre, puede hacer falta la firma o el asentimiento de tu cónyuge. Si hay un divorcio o un fallecimiento de por medio, conviene contarlo desde el principio para ver qué papeles faltan.",
+        ],
+      },
+      {
+        titulo: "Impuestos, servicios y expensas",
+        parrafos: [
+          "Las últimas boletas del impuesto inmobiliario, de la tasa municipal y de los servicios sirven para mostrar que no hay deudas o para saber cuánto hay que pagar antes de escriturar. El escribano igual pide los certificados de deuda a cada organismo, pero tenerlas a mano evita sorpresas.",
+          "Si es un departamento o una unidad en un PH, la administración tiene que dar un certificado de libre deuda de expensas. Preguntá también si hay expensas extraordinarias aprobadas o una obra prevista en el edificio, porque el comprador lo va a querer saber.",
+        ],
+      },
+      {
+        titulo: "Planos y construcción",
+        parrafos: [
+          "Lo ideal es que lo construido coincida con los planos aprobados por el municipio. Una ampliación sin declarar, un quincho o una habitación sumada en la terraza no siempre impiden vender, pero pueden complicar un crédito hipotecario del comprador o hacer que pida un descuento.",
+          "En los PH y departamentos también se mira el reglamento de copropiedad y el plano de subdivisión, que dicen qué partes son de tu unidad y cuáles son comunes.",
+        ],
+      },
+      {
+        titulo: "Casos que llevan más tiempo",
+        parrafos: [
+          "Si la propiedad es parte de una herencia, antes de vender hace falta que la sucesión tenga la declaratoria de herederos y que el juzgado autorice la venta o se inscriba a nombre de los herederos, según el caso. También llevan trámites extra una propiedad con hipoteca, con usufructo a favor de alguien, inscripta como bien de familia o vendida por un apoderado.",
+          "Ninguno de estos casos impide vender, pero cada uno tiene su camino. Lo mejor es consultarlo con un escribano o un abogado antes de firmar una reserva, para poner una fecha de escritura que se pueda cumplir. En Goicoechea Propiedades te ayudamos a revisar los papeles cuando tasamos tu propiedad, antes de publicarla.",
+        ],
+      },
+    ],
+    preguntas: [
+      {
+        pregunta: "¿Puedo publicar la propiedad si me falta algún papel?",
+        respuesta: "Sí, pero conviene saber qué falta y cuánto puede tardar en resolverse, para no comprometer una fecha de escritura que después no se pueda cumplir.",
+      },
+      {
+        pregunta: "¿Quién pide los certificados de dominio y de deudas?",
+        respuesta: "Normalmente los pide el escribano que hace la escritura, poco antes de la firma. Lo que te toca como vendedor es dar los datos de la propiedad y pagar las deudas que aparezcan.",
+      },
+      {
+        pregunta: "¿Qué pasa si perdí la escritura?",
+        respuesta: "La propiedad sigue siendo tuya. El escribano puede pedir una copia al registro o al protocolo donde se firmó; con los datos de la propiedad alcanza para empezar.",
+      },
+    ],
+    relacionados: [
+      { href: "/tasaciones", texto: "Pedí la tasación de tu propiedad" },
+      { href: "/guias/gastos-de-escrituracion", texto: "Gastos de escrituración: qué incluyen y quién paga" },
+      { href: "/guias/boleto-de-compraventa", texto: "Boleto de compraventa: qué revisar antes de firmar" },
+    ],
+  },
 ];
 
 // De la más nueva a la más vieja (las notas nuevas se agregan al final de la lista).
